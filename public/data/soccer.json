@@ -75,7 +75,7 @@
         "game_pk": 401933737,
         "game_date": "2026-11-28",
         "game_time_utc": "2026-11-28T17:30Z",
-        "status": "Scheduled",
+        "status": "Full Time",
         "home_team": {
           "id": 21300,
           "name": "Charlotte FC",
@@ -94,15 +94,15 @@
             "url": "https://tv.apple.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 1,
         "sport": "soccer"
       },
       {
         "game_pk": 401933724,
         "game_date": "2026-11-28",
         "game_time_utc": "2026-11-28T19:30Z",
-        "status": "Scheduled",
+        "status": "Full Time",
         "home_team": {
           "id": 6077,
           "name": "Houston Dynamo FC",
@@ -121,15 +121,15 @@
             "url": "https://tv.apple.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 3,
+        "away_score": 2,
         "sport": "soccer"
       },
       {
         "game_pk": 401933723,
         "game_date": "2026-11-28",
         "game_time_utc": "2026-11-28T21:30Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 10739,
           "name": "Philadelphia Union",
@@ -148,8 +148,8 @@
             "url": "https://tv.apple.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 0,
         "sport": "soccer"
       },
       {
@@ -298,7 +298,7 @@
         "game_pk": 401933718,
         "game_date": "2026-12-03",
         "game_time_utc": "2026-12-03T01:00Z",
-        "status": "Scheduled",
+        "status": "Canceled",
         "home_team": {
           "id": 182,
           "name": "Chicago Fire FC",
@@ -310,13 +310,7 @@
           "abbreviation": "CLT"
         },
         "venue": "SeatGeek Stadium",
-        "platforms": [
-          {
-            "label": "Apple TV+",
-            "color": "#555555",
-            "url": "https://tv.apple.com/"
-          }
-        ],
+        "platforms": [],
         "home_score": null,
         "away_score": null,
         "sport": "soccer"
