@@ -117,7 +117,7 @@
         "game_pk": 401933726,
         "game_date": "2026-11-29",
         "game_time_utc": "2026-11-29T01:30Z",
-        "status": "In Progress",
+        "status": "Full Time",
         "home_team": {
           "id": 18966,
           "name": "LAFC",
@@ -136,15 +136,15 @@
             "url": "https://tv.apple.com/"
           }
         ],
-        "home_score": 3,
-        "away_score": 0,
+        "home_score": 4,
+        "away_score": 1,
         "sport": "soccer"
       },
       {
         "game_pk": 401933721,
         "game_date": "2026-11-29",
-        "game_time_utc": "2026-11-29T03:30Z",
-        "status": "Scheduled",
+        "game_time_utc": "2026-11-29T04:00Z",
+        "status": "Final Score - After Penalties",
         "home_team": {
           "id": 9723,
           "name": "Portland Timbers",
@@ -168,8 +168,8 @@
             "url": "https://tv.apple.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 2,
         "sport": "soccer"
       }
     ],
@@ -265,13 +265,7 @@
           "abbreviation": "POR"
         },
         "venue": "Toyota Stadium",
-        "platforms": [
-          {
-            "label": "Apple TV+",
-            "color": "#555555",
-            "url": "https://tv.apple.com/"
-          }
-        ],
+        "platforms": [],
         "home_score": null,
         "away_score": null,
         "sport": "soccer"
@@ -280,7 +274,7 @@
         "game_pk": 401933736,
         "game_date": "2026-12-03",
         "game_time_utc": "2026-12-03T01:00Z",
-        "status": "Scheduled",
+        "status": "Canceled",
         "home_team": {
           "id": 18986,
           "name": "Nashville SC",

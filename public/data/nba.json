@@ -51,7 +51,7 @@
         "game_pk": 401910048,
         "game_date": "2026-11-29",
         "game_time_utc": "2026-11-29T01:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 4,
           "name": "Chicago Bulls",
@@ -64,15 +64,15 @@
         },
         "venue": "United Center",
         "platforms": [],
-        "home_score": 84,
-        "away_score": 88,
+        "home_score": 108,
+        "away_score": 107,
         "sport": "nba"
       },
       {
         "game_pk": 401910049,
         "game_date": "2026-11-29",
         "game_time_utc": "2026-11-29T01:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 15,
           "name": "Milwaukee Bucks",
@@ -85,15 +85,15 @@
         },
         "venue": "Fiserv Forum",
         "platforms": [],
-        "home_score": 96,
-        "away_score": 92,
+        "home_score": 119,
+        "away_score": 111,
         "sport": "nba"
       },
       {
         "game_pk": 401910050,
         "game_date": "2026-11-29",
         "game_time_utc": "2026-11-29T01:30Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 10,
           "name": "Houston Rockets",
@@ -112,8 +112,8 @@
             "url": "https://www.nba.com/watch"
           }
         ],
-        "home_score": 71,
-        "away_score": 56,
+        "home_score": 131,
+        "away_score": 93,
         "sport": "nba"
       }
     ],

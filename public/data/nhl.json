@@ -219,7 +219,7 @@
         "game_pk": 401892818,
         "game_date": "2026-11-29",
         "game_time_utc": "2026-11-29T00:30Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 15,
           "name": "Philadelphia Flyers",
@@ -238,7 +238,7 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": 0,
+        "home_score": 1,
         "away_score": 2,
         "sport": "nhl"
       },
@@ -246,7 +246,7 @@
         "game_pk": 401892819,
         "game_date": "2026-11-29",
         "game_time_utc": "2026-11-29T01:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 9,
           "name": "Dallas Stars",
@@ -265,15 +265,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": 5,
-        "away_score": 3,
+        "home_score": 7,
+        "away_score": 4,
         "sport": "nhl"
       },
       {
         "game_pk": 401892820,
         "game_date": "2026-11-29",
         "game_time_utc": "2026-11-29T02:00Z",
-        "status": "End of Period",
+        "status": "Final",
         "home_team": {
           "id": 17,
           "name": "Colorado Avalanche",
@@ -292,15 +292,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 6,
+        "away_score": 3,
         "sport": "nhl"
       },
       {
         "game_pk": 401892821,
         "game_date": "2026-11-29",
         "game_time_utc": "2026-11-29T02:00Z",
-        "status": "End of Period",
+        "status": "Final",
         "home_team": {
           "id": 8,
           "name": "Los Angeles Kings",
@@ -319,15 +319,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 5,
+        "away_score": 4,
         "sport": "nhl"
       },
       {
         "game_pk": 401892822,
         "game_date": "2026-11-29",
         "game_time_utc": "2026-11-29T03:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 124292,
           "name": "Seattle Kraken",
@@ -346,8 +346,8 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 3,
         "sport": "nhl"
       }
     ],
