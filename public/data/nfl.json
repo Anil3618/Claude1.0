@@ -1,38 +1,9 @@
 {
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-11-29",
   "sport": "nfl",
   "label": "NFL",
-  "game_count": 13,
+  "game_count": 12,
   "dates": {
-    "2026-11-27": [
-      {
-        "game_pk": 401873083,
-        "game_date": "2026-11-27",
-        "game_time_utc": "2026-11-27T20:00Z",
-        "status": "Final",
-        "home_team": {
-          "id": 23,
-          "name": "Pittsburgh Steelers",
-          "abbreviation": "PIT"
-        },
-        "away_team": {
-          "id": 7,
-          "name": "Denver Broncos",
-          "abbreviation": "DEN"
-        },
-        "venue": "Acrisure Stadium",
-        "platforms": [
-          {
-            "label": "Prime Video",
-            "color": "#00A8E0",
-            "url": "https://www.amazon.com/primevideo"
-          }
-        ],
-        "home_score": 27,
-        "away_score": 5,
-        "sport": "nfl"
-      }
-    ],
     "2026-11-29": [
       {
         "game_pk": 401873087,

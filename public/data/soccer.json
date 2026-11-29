@@ -1,75 +1,9 @@
 {
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-11-29",
   "sport": "soccer",
   "label": "MLS",
-  "game_count": 16,
+  "game_count": 14,
   "dates": {
-    "2026-11-27": [
-      {
-        "game_pk": 401933727,
-        "game_date": "2026-11-28",
-        "game_time_utc": "2026-11-28T01:00Z",
-        "status": "Full Time",
-        "home_team": {
-          "id": 183,
-          "name": "Columbus Crew",
-          "abbreviation": "CLB"
-        },
-        "away_team": {
-          "id": 20232,
-          "name": "Inter Miami CF",
-          "abbreviation": "MIA"
-        },
-        "venue": "ScottsMiracle-Gro Field",
-        "platforms": [
-          {
-            "label": "FS1",
-            "color": "#003087",
-            "url": "https://www.foxsports.com/"
-          },
-          {
-            "label": "Apple TV+",
-            "color": "#555555",
-            "url": "https://tv.apple.com/"
-          }
-        ],
-        "home_score": 1,
-        "away_score": 0,
-        "sport": "soccer"
-      },
-      {
-        "game_pk": 401933725,
-        "game_date": "2026-11-28",
-        "game_time_utc": "2026-11-28T03:00Z",
-        "status": "Full Time",
-        "home_team": {
-          "id": 4771,
-          "name": "Real Salt Lake",
-          "abbreviation": "RSL"
-        },
-        "away_team": {
-          "id": 9727,
-          "name": "Vancouver Whitecaps",
-          "abbreviation": "VAN"
-        },
-        "venue": "America First Field",
-        "platforms": [
-          {
-            "label": "FS1",
-            "color": "#003087",
-            "url": "https://www.foxsports.com/"
-          },
-          {
-            "label": "Apple TV+",
-            "color": "#555555",
-            "url": "https://tv.apple.com/"
-          }
-        ],
-        "home_score": 0,
-        "away_score": 1,
-        "sport": "soccer"
-      }
-    ],
     "2026-11-28": [
       {
         "game_pk": 401933737,
@@ -129,7 +63,7 @@
         "game_pk": 401933723,
         "game_date": "2026-11-28",
         "game_time_utc": "2026-11-28T21:30Z",
-        "status": "In Progress",
+        "status": "Full Time",
         "home_team": {
           "id": 10739,
           "name": "Philadelphia Union",
@@ -148,7 +82,7 @@
             "url": "https://tv.apple.com/"
           }
         ],
-        "home_score": 0,
+        "home_score": 1,
         "away_score": 0,
         "sport": "soccer"
       },
@@ -156,7 +90,7 @@
         "game_pk": 401933722,
         "game_date": "2026-11-28",
         "game_time_utc": "2026-11-28T23:30Z",
-        "status": "Scheduled",
+        "status": "Full Time",
         "home_team": {
           "id": 18267,
           "name": "FC Cincinnati",
@@ -175,15 +109,15 @@
             "url": "https://tv.apple.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 1,
+        "away_score": 0,
         "sport": "soccer"
       },
       {
         "game_pk": 401933726,
         "game_date": "2026-11-29",
         "game_time_utc": "2026-11-29T01:30Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 18966,
           "name": "LAFC",
@@ -202,8 +136,8 @@
             "url": "https://tv.apple.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 3,
+        "away_score": 0,
         "sport": "soccer"
       },
       {
@@ -358,13 +292,7 @@
           "abbreviation": "CIN"
         },
         "venue": "GEODIS Park",
-        "platforms": [
-          {
-            "label": "Apple TV+",
-            "color": "#555555",
-            "url": "https://tv.apple.com/"
-          }
-        ],
+        "platforms": [],
         "home_score": null,
         "away_score": null,
         "sport": "soccer"
