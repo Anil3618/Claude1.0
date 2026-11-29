@@ -356,7 +356,7 @@
         "game_pk": 401892823,
         "game_date": "2026-11-29",
         "game_time_utc": "2026-11-29T19:00Z",
-        "status": "Scheduled",
+        "status": "End of Period",
         "home_team": {
           "id": 4,
           "name": "Chicago Blackhawks",

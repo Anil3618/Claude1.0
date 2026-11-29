@@ -9,7 +9,7 @@
         "game_pk": 401873087,
         "game_date": "2026-11-29",
         "game_time_utc": "2026-11-29T18:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 4,
           "name": "Cincinnati Bengals",
@@ -28,15 +28,15 @@
             "url": "https://www.cbs.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 9,
+        "away_score": 3,
         "sport": "nfl"
       },
       {
         "game_pk": 401873088,
         "game_date": "2026-11-29",
         "game_time_utc": "2026-11-29T18:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 11,
           "name": "Indianapolis Colts",
@@ -49,15 +49,15 @@
         },
         "venue": "Lucas Oil Stadium",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 23,
+        "away_score": 20,
         "sport": "nfl"
       },
       {
         "game_pk": 401873089,
         "game_date": "2026-11-29",
         "game_time_utc": "2026-11-29T18:00Z",
-        "status": "Scheduled",
+        "status": "Halftime",
         "home_team": {
           "id": 15,
           "name": "Miami Dolphins",
@@ -84,7 +84,7 @@
         "game_pk": 401873084,
         "game_date": "2026-11-29",
         "game_time_utc": "2026-11-29T18:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 16,
           "name": "Minnesota Vikings",
@@ -97,15 +97,15 @@
         },
         "venue": "U.S. Bank Stadium",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 14,
+        "away_score": 14,
         "sport": "nfl"
       },
       {
         "game_pk": 401873090,
         "game_date": "2026-11-29",
         "game_time_utc": "2026-11-29T18:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 30,
           "name": "Jacksonville Jaguars",
@@ -118,15 +118,15 @@
         },
         "venue": "EverBank Stadium",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 28,
+        "away_score": 10,
         "sport": "nfl"
       },
       {
         "game_pk": 401873085,
         "game_date": "2026-11-29",
         "game_time_utc": "2026-11-29T18:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 34,
           "name": "Houston Texans",
@@ -145,8 +145,8 @@
             "url": "https://www.cbs.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 6,
+        "away_score": 20,
         "sport": "nfl"
       },
       {
