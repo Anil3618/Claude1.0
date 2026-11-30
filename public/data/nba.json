@@ -162,7 +162,7 @@
         "game_pk": 401910058,
         "game_date": "2026-11-29",
         "game_time_utc": "2026-11-29T23:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 22,
           "name": "Portland Trail Blazers",
@@ -175,15 +175,15 @@
         },
         "venue": "Moda Center",
         "platforms": [],
-        "home_score": 110,
-        "away_score": 108,
+        "home_score": 112,
+        "away_score": 109,
         "sport": "nba"
       },
       {
         "game_pk": 401910059,
         "game_date": "2026-11-30",
         "game_time_utc": "2026-11-30T01:30Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 9,
           "name": "Golden State Warriors",
@@ -196,15 +196,15 @@
         },
         "venue": "Chase Center",
         "platforms": [],
-        "home_score": 2,
-        "away_score": 11,
+        "home_score": 105,
+        "away_score": 103,
         "sport": "nba"
       },
       {
         "game_pk": 401910060,
         "game_date": "2026-11-30",
         "game_time_utc": "2026-11-30T02:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 23,
           "name": "Sacramento Kings",
@@ -217,8 +217,8 @@
         },
         "venue": "Golden 1 Center",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 98,
+        "away_score": 116,
         "sport": "nba"
       }
     ],
