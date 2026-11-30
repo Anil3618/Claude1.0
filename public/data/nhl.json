@@ -59,7 +59,7 @@
         "game_pk": 401892825,
         "game_date": "2026-11-30",
         "game_time_utc": "2026-11-30T18:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 27,
           "name": "Nashville Predators",
@@ -72,8 +72,8 @@
         },
         "venue": "Bridgestone Arena",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 3,
         "sport": "nhl"
       },
       {
