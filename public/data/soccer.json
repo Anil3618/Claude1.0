@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-01",
   "sport": "soccer",
   "label": "MLS",
-  "game_count": 8,
+  "game_count": 12,
   "dates": {
     "2026-12-02": [
       {
@@ -180,6 +180,123 @@
           "abbreviation": "HOU"
         },
         "venue": "PayPal Park",
+        "platforms": [
+          {
+            "label": "Apple TV+",
+            "color": "#555555",
+            "url": "https://tv.apple.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "soccer"
+      }
+    ],
+    "2026-12-05": [
+      {
+        "game_pk": 401937601,
+        "game_date": "2026-12-06",
+        "game_time_utc": "2026-12-06T00:30Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 131556,
+          "name": "TBD Home",
+          "abbreviation": "TBD Home"
+        },
+        "away_team": {
+          "id": 183,
+          "name": "Columbus Crew",
+          "abbreviation": "CLB"
+        },
+        "venue": null,
+        "platforms": [
+          {
+            "label": "Apple TV+",
+            "color": "#555555",
+            "url": "https://tv.apple.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "soccer"
+      }
+    ],
+    "2026-12-06": [
+      {
+        "game_pk": 401937455,
+        "game_date": "2026-12-06",
+        "game_time_utc": "2026-12-06T17:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 21300,
+          "name": "Charlotte FC",
+          "abbreviation": "CLT"
+        },
+        "away_team": {
+          "id": 18267,
+          "name": "FC Cincinnati",
+          "abbreviation": "CIN"
+        },
+        "venue": "Bank of America Stadium",
+        "platforms": [
+          {
+            "label": "Apple TV+",
+            "color": "#555555",
+            "url": "https://tv.apple.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "soccer"
+      },
+      {
+        "game_pk": 401937600,
+        "game_date": "2026-12-06",
+        "game_time_utc": "2026-12-06T20:30Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 185,
+          "name": "FC Dallas",
+          "abbreviation": "DAL"
+        },
+        "away_team": {
+          "id": 131554,
+          "name": "TBD Away",
+          "abbreviation": "TBD Away"
+        },
+        "venue": "Toyota Stadium",
+        "platforms": [
+          {
+            "label": "FS1",
+            "color": "#003087",
+            "url": "https://www.foxsports.com/"
+          },
+          {
+            "label": "Apple TV+",
+            "color": "#555555",
+            "url": "https://tv.apple.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "soccer"
+      },
+      {
+        "game_pk": 401937447,
+        "game_date": "2026-12-06",
+        "game_time_utc": "2026-12-06T23:30Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 9727,
+          "name": "Vancouver Whitecaps",
+          "abbreviation": "VAN"
+        },
+        "away_team": {
+          "id": 131554,
+          "name": "TBD Away",
+          "abbreviation": "TBD Away"
+        },
+        "venue": "BC Place",
         "platforms": [
           {
             "label": "Apple TV+",
