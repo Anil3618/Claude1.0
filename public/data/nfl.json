@@ -1,38 +1,9 @@
 {
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-02",
   "sport": "nfl",
   "label": "NFL",
-  "game_count": 15,
+  "game_count": 14,
   "dates": {
-    "2026-11-30": [
-      {
-        "game_pk": 401873094,
-        "game_date": "2026-12-01",
-        "game_time_utc": "2026-12-01T01:15Z",
-        "status": "Final",
-        "home_team": {
-          "id": 27,
-          "name": "Tampa Bay Buccaneers",
-          "abbreviation": "TB"
-        },
-        "away_team": {
-          "id": 29,
-          "name": "Carolina Panthers",
-          "abbreviation": "CAR"
-        },
-        "venue": "Raymond James Stadium",
-        "platforms": [
-          {
-            "label": "ESPN",
-            "color": "#CC0000",
-            "url": "https://www.espn.com/watch/"
-          }
-        ],
-        "home_score": 20,
-        "away_score": 38,
-        "sport": "nfl"
-      }
-    ],
     "2026-12-03": [
       {
         "game_pk": 401873096,
