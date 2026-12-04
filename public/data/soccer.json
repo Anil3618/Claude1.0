@@ -1,92 +1,9 @@
 {
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "sport": "soccer",
   "label": "MLS",
-  "game_count": 7,
+  "game_count": 4,
   "dates": {
-    "2026-12-02": [
-      {
-        "game_pk": 401933719,
-        "game_date": "2026-12-03",
-        "game_time_utc": "2026-12-03T00:00Z",
-        "status": "Full Time",
-        "home_team": {
-          "id": 189,
-          "name": "New England Revolution",
-          "abbreviation": "NE"
-        },
-        "away_team": {
-          "id": 10739,
-          "name": "Philadelphia Union",
-          "abbreviation": "PHI"
-        },
-        "venue": "Gillette Stadium",
-        "platforms": [
-          {
-            "label": "Apple TV+",
-            "color": "#555555",
-            "url": "https://tv.apple.com/"
-          }
-        ],
-        "home_score": 2,
-        "away_score": 1,
-        "sport": "soccer"
-      },
-      {
-        "game_pk": 401933735,
-        "game_date": "2026-12-03",
-        "game_time_utc": "2026-12-03T01:30Z",
-        "status": "Full Time",
-        "home_team": {
-          "id": 21812,
-          "name": "St. Louis CITY SC",
-          "abbreviation": "STL"
-        },
-        "away_team": {
-          "id": 18966,
-          "name": "LAFC",
-          "abbreviation": "LAFC"
-        },
-        "venue": "Energizer Park",
-        "platforms": [
-          {
-            "label": "Apple TV+",
-            "color": "#555555",
-            "url": "https://tv.apple.com/"
-          }
-        ],
-        "home_score": 1,
-        "away_score": 0,
-        "sport": "soccer"
-      },
-      {
-        "game_pk": 401933715,
-        "game_date": "2026-12-03",
-        "game_time_utc": "2026-12-03T03:00Z",
-        "status": "Full Time",
-        "home_team": {
-          "id": 191,
-          "name": "San Jose Earthquakes",
-          "abbreviation": "SJ"
-        },
-        "away_team": {
-          "id": 6077,
-          "name": "Houston Dynamo FC",
-          "abbreviation": "HOU"
-        },
-        "venue": "PayPal Park",
-        "platforms": [
-          {
-            "label": "Apple TV+",
-            "color": "#555555",
-            "url": "https://tv.apple.com/"
-          }
-        ],
-        "home_score": 3,
-        "away_score": 1,
-        "sport": "soccer"
-      }
-    ],
     "2026-12-05": [
       {
         "game_pk": 401937601,

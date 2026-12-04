@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "sport": "nfl",
   "label": "NFL",
-  "game_count": 14,
+  "game_count": 15,
   "dates": {
     "2026-12-03": [
       {
         "game_pk": 401873096,
         "game_date": "2026-12-04",
         "game_time_utc": "2026-12-04T01:15Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 14,
           "name": "Los Angeles Rams",
@@ -28,8 +28,8 @@
             "url": "https://www.amazon.com/primevideo"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 10,
+        "away_score": 17,
         "sport": "nfl"
       }
     ],
@@ -356,6 +356,35 @@
             "label": "ABC",
             "color": "#006DB7",
             "url": "https://abc.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      }
+    ],
+    "2026-12-10": [
+      {
+        "game_pk": 401873109,
+        "game_date": "2026-12-11",
+        "game_time_utc": "2026-12-11T01:15Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 17,
+          "name": "New England Patriots",
+          "abbreviation": "NE"
+        },
+        "away_team": {
+          "id": 16,
+          "name": "Minnesota Vikings",
+          "abbreviation": "MIN"
+        },
+        "venue": "Gillette Stadium",
+        "platforms": [
+          {
+            "label": "Prime Video",
+            "color": "#00A8E0",
+            "url": "https://www.amazon.com/primevideo"
           }
         ],
         "home_score": null,
