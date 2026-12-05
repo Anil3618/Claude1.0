@@ -1,38 +1,9 @@
 {
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "sport": "nfl",
   "label": "NFL",
-  "game_count": 15,
+  "game_count": 14,
   "dates": {
-    "2026-12-03": [
-      {
-        "game_pk": 401873096,
-        "game_date": "2026-12-04",
-        "game_time_utc": "2026-12-04T01:15Z",
-        "status": "Final",
-        "home_team": {
-          "id": 14,
-          "name": "Los Angeles Rams",
-          "abbreviation": "LAR"
-        },
-        "away_team": {
-          "id": 12,
-          "name": "Kansas City Chiefs",
-          "abbreviation": "KC"
-        },
-        "venue": "SoFi Stadium",
-        "platforms": [
-          {
-            "label": "Prime Video",
-            "color": "#00A8E0",
-            "url": "https://www.amazon.com/primevideo"
-          }
-        ],
-        "home_score": 10,
-        "away_score": 17,
-        "sport": "nfl"
-      }
-    ],
     "2026-12-06": [
       {
         "game_pk": 401873098,
