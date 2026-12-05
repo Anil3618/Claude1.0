@@ -390,9 +390,9 @@
           "abbreviation": "TBD"
         },
         "away_team": {
-          "id": -2,
-          "name": "TBD",
-          "abbreviation": "TBD"
+          "id": 24,
+          "name": "San Antonio Spurs",
+          "abbreviation": "SA"
         },
         "venue": null,
         "platforms": [
