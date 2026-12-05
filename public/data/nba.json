@@ -9,7 +9,7 @@
         "game_pk": 401909450,
         "game_date": "2026-12-05",
         "game_time_utc": "2026-12-05T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 1,
           "name": "Atlanta Hawks",
@@ -28,15 +28,15 @@
             "url": "https://www.amazon.com/primevideo"
           }
         ],
-        "home_score": 20,
-        "away_score": 24,
+        "home_score": 107,
+        "away_score": 98,
         "sport": "nba"
       },
       {
         "game_pk": 401909451,
         "game_date": "2026-12-05",
         "game_time_utc": "2026-12-05T02:30Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 6,
           "name": "Dallas Mavericks",
@@ -55,8 +55,8 @@
             "url": "https://www.amazon.com/primevideo"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 122,
+        "away_score": 129,
         "sport": "nba"
       }
     ],
