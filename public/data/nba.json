@@ -2,7 +2,7 @@
   "generated_at": "2026-12-06",
   "sport": "nba",
   "label": "NBA",
-  "game_count": 36,
+  "game_count": 37,
   "dates": {
     "2026-12-05": [
       {
@@ -298,8 +298,8 @@
     "2026-12-08": [
       {
         "game_pk": 401937079,
-        "game_date": "2026-12-08",
-        "game_time_utc": "2026-12-08T05:00Z",
+        "game_date": "2026-12-09",
+        "game_time_utc": "2026-12-09T00:00Z",
         "status": "Scheduled",
         "home_team": {
           "id": 1,
@@ -325,20 +325,20 @@
       },
       {
         "game_pk": 401937080,
-        "game_date": "2026-12-08",
-        "game_time_utc": "2026-12-08T05:00Z",
+        "game_date": "2026-12-09",
+        "game_time_utc": "2026-12-09T02:30Z",
         "status": "Scheduled",
         "home_team": {
-          "id": -1,
-          "name": "TBD",
-          "abbreviation": "TBD"
+          "id": 29,
+          "name": "Memphis Grizzlies",
+          "abbreviation": "MEM"
         },
         "away_team": {
           "id": 24,
           "name": "San Antonio Spurs",
           "abbreviation": "SA"
         },
-        "venue": null,
+        "venue": "FedExForum",
         "platforms": [
           {
             "label": "Prime Video",
@@ -494,6 +494,27 @@
           "abbreviation": "TOR"
         },
         "venue": "Fiserv Forum",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nba"
+      },
+      {
+        "game_pk": 401938765,
+        "game_date": "2026-12-11",
+        "game_time_utc": "2026-12-11T01:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 6,
+          "name": "Dallas Mavericks",
+          "abbreviation": "DAL"
+        },
+        "away_team": {
+          "id": 22,
+          "name": "Portland Trail Blazers",
+          "abbreviation": "POR"
+        },
+        "venue": "American Airlines Center",
         "platforms": [],
         "home_score": null,
         "away_score": null,
