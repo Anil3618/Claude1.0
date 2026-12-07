@@ -1,38 +1,9 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-07",
   "sport": "soccer",
   "label": "MLS",
-  "game_count": 4,
+  "game_count": 5,
   "dates": {
-    "2026-12-05": [
-      {
-        "game_pk": 401937601,
-        "game_date": "2026-12-06",
-        "game_time_utc": "2026-12-06T00:30Z",
-        "status": "Full Time",
-        "home_team": {
-          "id": 189,
-          "name": "New England Revolution",
-          "abbreviation": "NE"
-        },
-        "away_team": {
-          "id": 183,
-          "name": "Columbus Crew",
-          "abbreviation": "CLB"
-        },
-        "venue": "Gillette Stadium",
-        "platforms": [
-          {
-            "label": "Apple TV+",
-            "color": "#555555",
-            "url": "https://tv.apple.com/"
-          }
-        ],
-        "home_score": 2,
-        "away_score": 1,
-        "sport": "soccer"
-      }
-    ],
     "2026-12-06": [
       {
         "game_pk": 401937455,
@@ -65,7 +36,7 @@
         "game_pk": 401937600,
         "game_date": "2026-12-06",
         "game_time_utc": "2026-12-06T20:30Z",
-        "status": "Second Half",
+        "status": "Full Time",
         "home_team": {
           "id": 185,
           "name": "FC Dallas",
@@ -89,15 +60,15 @@
             "url": "https://tv.apple.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 2,
         "sport": "soccer"
       },
       {
         "game_pk": 401937447,
         "game_date": "2026-12-06",
         "game_time_utc": "2026-12-06T23:30Z",
-        "status": "Scheduled",
+        "status": "Full Time",
         "home_team": {
           "id": 9727,
           "name": "Vancouver Whitecaps",
@@ -107,6 +78,62 @@
           "id": 191,
           "name": "San Jose Earthquakes",
           "abbreviation": "SJ"
+        },
+        "venue": "BC Place",
+        "platforms": [
+          {
+            "label": "Apple TV+",
+            "color": "#555555",
+            "url": "https://tv.apple.com/"
+          }
+        ],
+        "home_score": 4,
+        "away_score": 2,
+        "sport": "soccer"
+      }
+    ],
+    "2026-12-12": [
+      {
+        "game_pk": 401938766,
+        "game_date": "2026-12-12",
+        "game_time_utc": "2026-12-12T23:30Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 189,
+          "name": "New England Revolution",
+          "abbreviation": "NE"
+        },
+        "away_team": {
+          "id": 21300,
+          "name": "Charlotte FC",
+          "abbreviation": "CLT"
+        },
+        "venue": "Gillette Stadium",
+        "platforms": [
+          {
+            "label": "Apple TV+",
+            "color": "#555555",
+            "url": "https://tv.apple.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "soccer"
+      },
+      {
+        "game_pk": 401938810,
+        "game_date": "2026-12-13",
+        "game_time_utc": "2026-12-13T02:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 9727,
+          "name": "Vancouver Whitecaps",
+          "abbreviation": "VAN"
+        },
+        "away_team": {
+          "id": 21812,
+          "name": "St. Louis CITY SC",
+          "abbreviation": "STL"
         },
         "venue": "BC Place",
         "platforms": [
