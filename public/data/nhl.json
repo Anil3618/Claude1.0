@@ -84,7 +84,7 @@
         "game_pk": 401892880,
         "game_date": "2026-12-08",
         "game_time_utc": "2026-12-08T02:00Z",
-        "status": "End of Period",
+        "status": "Final",
         "home_team": {
           "id": 22,
           "name": "Vancouver Canucks",
@@ -103,8 +103,8 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 4,
         "sport": "nhl"
       }
     ],
@@ -1338,7 +1338,13 @@
           "abbreviation": "BUF"
         },
         "venue": "Canadian Tire Centre",
-        "platforms": [],
+        "platforms": [
+          {
+            "label": "ESPN+",
+            "color": "#CC0000",
+            "url": "https://plus.espn.com/"
+          }
+        ],
         "home_score": null,
         "away_score": null,
         "sport": "nhl"
