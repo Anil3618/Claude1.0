@@ -1,97 +1,9 @@
 {
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-08",
   "sport": "soccer",
   "label": "MLS",
-  "game_count": 5,
+  "game_count": 2,
   "dates": {
-    "2026-12-06": [
-      {
-        "game_pk": 401937455,
-        "game_date": "2026-12-06",
-        "game_time_utc": "2026-12-06T17:00Z",
-        "status": "Full Time",
-        "home_team": {
-          "id": 21300,
-          "name": "Charlotte FC",
-          "abbreviation": "CLT"
-        },
-        "away_team": {
-          "id": 18267,
-          "name": "FC Cincinnati",
-          "abbreviation": "CIN"
-        },
-        "venue": "Bank of America Stadium",
-        "platforms": [
-          {
-            "label": "Apple TV+",
-            "color": "#555555",
-            "url": "https://tv.apple.com/"
-          }
-        ],
-        "home_score": 3,
-        "away_score": 1,
-        "sport": "soccer"
-      },
-      {
-        "game_pk": 401937600,
-        "game_date": "2026-12-06",
-        "game_time_utc": "2026-12-06T20:30Z",
-        "status": "Full Time",
-        "home_team": {
-          "id": 185,
-          "name": "FC Dallas",
-          "abbreviation": "DAL"
-        },
-        "away_team": {
-          "id": 21812,
-          "name": "St. Louis CITY SC",
-          "abbreviation": "STL"
-        },
-        "venue": "Toyota Stadium",
-        "platforms": [
-          {
-            "label": "FS1",
-            "color": "#003087",
-            "url": "https://www.foxsports.com/"
-          },
-          {
-            "label": "Apple TV+",
-            "color": "#555555",
-            "url": "https://tv.apple.com/"
-          }
-        ],
-        "home_score": 0,
-        "away_score": 2,
-        "sport": "soccer"
-      },
-      {
-        "game_pk": 401937447,
-        "game_date": "2026-12-06",
-        "game_time_utc": "2026-12-06T23:30Z",
-        "status": "Full Time",
-        "home_team": {
-          "id": 9727,
-          "name": "Vancouver Whitecaps",
-          "abbreviation": "VAN"
-        },
-        "away_team": {
-          "id": 191,
-          "name": "San Jose Earthquakes",
-          "abbreviation": "SJ"
-        },
-        "venue": "BC Place",
-        "platforms": [
-          {
-            "label": "Apple TV+",
-            "color": "#555555",
-            "url": "https://tv.apple.com/"
-          }
-        ],
-        "home_score": 4,
-        "away_score": 2,
-        "sport": "soccer"
-      }
-    ],
     "2026-12-12": [
       {
         "game_pk": 401938766,
