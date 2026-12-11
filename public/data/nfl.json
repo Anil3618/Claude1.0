@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-11",
   "sport": "nfl",
   "label": "NFL",
-  "game_count": 15,
+  "game_count": 16,
   "dates": {
     "2026-12-10": [
       {
         "game_pk": 401873109,
         "game_date": "2026-12-11",
         "game_time_utc": "2026-12-11T01:15Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 17,
           "name": "New England Patriots",
@@ -28,8 +28,8 @@
             "url": "https://www.amazon.com/primevideo"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 9,
+        "away_score": 10,
         "sport": "nfl"
       }
     ],
@@ -372,6 +372,35 @@
             "label": "ESPN",
             "color": "#CC0000",
             "url": "https://www.espn.com/watch/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      }
+    ],
+    "2026-12-17": [
+      {
+        "game_pk": 401873124,
+        "game_date": "2026-12-18",
+        "game_time_utc": "2026-12-18T01:15Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 24,
+          "name": "Los Angeles Chargers",
+          "abbreviation": "LAC"
+        },
+        "away_team": {
+          "id": 25,
+          "name": "San Francisco 49ers",
+          "abbreviation": "SF"
+        },
+        "venue": "SoFi Stadium",
+        "platforms": [
+          {
+            "label": "Prime Video",
+            "color": "#00A8E0",
+            "url": "https://www.amazon.com/primevideo"
           }
         ],
         "home_score": null,
