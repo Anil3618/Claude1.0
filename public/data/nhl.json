@@ -84,7 +84,7 @@
         "game_pk": 401892908,
         "game_date": "2026-12-12",
         "game_time_utc": "2026-12-12T03:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 18,
           "name": "San Jose Sharks",
@@ -103,7 +103,7 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": 3,
+        "home_score": 5,
         "away_score": 2,
         "sport": "nhl"
       }
@@ -113,7 +113,7 @@
         "game_pk": 401892909,
         "game_date": "2026-12-12",
         "game_time_utc": "2026-12-12T18:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 1,
           "name": "Boston Bruins",
@@ -126,15 +126,15 @@
         },
         "venue": "TD Garden",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 3,
+        "away_score": 5,
         "sport": "nhl"
       },
       {
         "game_pk": 401892910,
         "game_date": "2026-12-12",
         "game_time_utc": "2026-12-12T18:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 29,
           "name": "Columbus Blue Jackets",
@@ -153,8 +153,8 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 1,
+        "away_score": 5,
         "sport": "nhl"
       },
       {
