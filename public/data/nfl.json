@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "sport": "nfl",
   "label": "NFL",
-  "game_count": 15,
+  "game_count": 17,
   "dates": {
     "2026-12-13": [
       {
@@ -372,6 +372,56 @@
             "label": "Prime Video",
             "color": "#00A8E0",
             "url": "https://www.amazon.com/primevideo"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      }
+    ],
+    "2026-12-19": [
+      {
+        "game_pk": 401873125,
+        "game_date": "2026-12-19",
+        "game_time_utc": "2026-12-19T22:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 21,
+          "name": "Philadelphia Eagles",
+          "abbreviation": "PHI"
+        },
+        "away_team": {
+          "id": 26,
+          "name": "Seattle Seahawks",
+          "abbreviation": "SEA"
+        },
+        "venue": "Lincoln Financial Field",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873126,
+        "game_date": "2026-12-20",
+        "game_time_utc": "2026-12-20T01:20Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 2,
+          "name": "Buffalo Bills",
+          "abbreviation": "BUF"
+        },
+        "away_team": {
+          "id": 3,
+          "name": "Chicago Bears",
+          "abbreviation": "CHI"
+        },
+        "venue": "Highmark Stadium",
+        "platforms": [
+          {
+            "label": "CBS",
+            "color": "#0033A0",
+            "url": "https://www.cbs.com/"
           }
         ],
         "home_score": null,
