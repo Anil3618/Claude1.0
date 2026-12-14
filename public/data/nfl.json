@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-13",
+  "generated_at": "2026-12-14",
   "sport": "nfl",
   "label": "NFL",
-  "game_count": 17,
+  "game_count": 29,
   "dates": {
     "2026-12-13": [
       {
         "game_pk": 401873119,
         "game_date": "2026-12-13",
         "game_time_utc": "2026-12-13T18:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 4,
           "name": "Cincinnati Bengals",
@@ -22,15 +22,15 @@
         },
         "venue": "Paycor Stadium",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 30,
+        "away_score": 20,
         "sport": "nfl"
       },
       {
         "game_pk": 401873110,
         "game_date": "2026-12-13",
         "game_time_utc": "2026-12-13T18:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 5,
           "name": "Cleveland Browns",
@@ -49,15 +49,15 @@
             "url": "https://www.cbs.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 27,
+        "away_score": 13,
         "sport": "nfl"
       },
       {
         "game_pk": 401873117,
         "game_date": "2026-12-13",
         "game_time_utc": "2026-12-13T18:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 8,
           "name": "Detroit Lions",
@@ -70,15 +70,15 @@
         },
         "venue": "Ford Field",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 31,
+        "away_score": 24,
         "sport": "nfl"
       },
       {
         "game_pk": 401873111,
         "game_date": "2026-12-13",
         "game_time_utc": "2026-12-13T18:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 15,
           "name": "Miami Dolphins",
@@ -97,15 +97,15 @@
             "url": "https://www.cbs.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 23,
+        "away_score": 29,
         "sport": "nfl"
       },
       {
         "game_pk": 401873112,
         "game_date": "2026-12-13",
         "game_time_utc": "2026-12-13T18:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 20,
           "name": "New York Jets",
@@ -124,15 +124,15 @@
             "url": "https://www.cbs.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 22,
+        "away_score": 24,
         "sport": "nfl"
       },
       {
         "game_pk": 401873114,
         "game_date": "2026-12-13",
         "game_time_utc": "2026-12-13T18:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 21,
           "name": "Philadelphia Eagles",
@@ -145,15 +145,15 @@
         },
         "venue": "Lincoln Financial Field",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 27,
         "sport": "nfl"
       },
       {
         "game_pk": 401873113,
         "game_date": "2026-12-13",
         "game_time_utc": "2026-12-13T18:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 28,
           "name": "Washington Commanders",
@@ -172,15 +172,15 @@
             "url": "https://www.cbs.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 22,
+        "away_score": 19,
         "sport": "nfl"
       },
       {
         "game_pk": 401873115,
         "game_date": "2026-12-13",
         "game_time_utc": "2026-12-13T18:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 29,
           "name": "Carolina Panthers",
@@ -199,15 +199,15 @@
             "url": "https://www.cbs.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 52,
+        "away_score": 35,
         "sport": "nfl"
       },
       {
         "game_pk": 401873116,
         "game_date": "2026-12-13",
         "game_time_utc": "2026-12-13T18:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 33,
           "name": "Baltimore Ravens",
@@ -220,15 +220,15 @@
         },
         "venue": "M&T Bank Stadium",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 32,
+        "away_score": 33,
         "sport": "nfl"
       },
       {
         "game_pk": 401873118,
         "game_date": "2026-12-13",
         "game_time_utc": "2026-12-13T21:05Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 13,
           "name": "Las Vegas Raiders",
@@ -247,15 +247,15 @@
             "url": "https://www.cbs.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 18,
+        "away_score": 41,
         "sport": "nfl"
       },
       {
         "game_pk": 401873120,
         "game_date": "2026-12-13",
         "game_time_utc": "2026-12-13T21:25Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 25,
           "name": "San Francisco 49ers",
@@ -268,15 +268,15 @@
         },
         "venue": "Levi's Stadium",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 27,
+        "away_score": 12,
         "sport": "nfl"
       },
       {
         "game_pk": 401873121,
         "game_date": "2026-12-13",
         "game_time_utc": "2026-12-13T21:25Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 26,
           "name": "Seattle Seahawks",
@@ -289,8 +289,8 @@
         },
         "venue": "Lumen Field",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 38,
+        "away_score": 10,
         "sport": "nfl"
       },
       {
@@ -422,6 +422,302 @@
             "label": "CBS",
             "color": "#0033A0",
             "url": "https://www.cbs.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      }
+    ],
+    "2026-12-20": [
+      {
+        "game_pk": 401873133,
+        "game_date": "2026-12-20",
+        "game_time_utc": "2026-12-20T18:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 9,
+          "name": "Green Bay Packers",
+          "abbreviation": "GB"
+        },
+        "away_team": {
+          "id": 15,
+          "name": "Miami Dolphins",
+          "abbreviation": "MIA"
+        },
+        "venue": "Lambeau Field",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873131,
+        "game_date": "2026-12-20",
+        "game_time_utc": "2026-12-20T18:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 10,
+          "name": "Tennessee Titans",
+          "abbreviation": "TEN"
+        },
+        "away_team": {
+          "id": 11,
+          "name": "Indianapolis Colts",
+          "abbreviation": "IND"
+        },
+        "venue": "Nissan Stadium",
+        "platforms": [
+          {
+            "label": "CBS",
+            "color": "#0033A0",
+            "url": "https://www.cbs.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873130,
+        "game_date": "2026-12-20",
+        "game_time_utc": "2026-12-20T18:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 19,
+          "name": "New York Giants",
+          "abbreviation": "NYG"
+        },
+        "away_team": {
+          "id": 5,
+          "name": "Cleveland Browns",
+          "abbreviation": "CLE"
+        },
+        "venue": "MetLife Stadium",
+        "platforms": [
+          {
+            "label": "CBS",
+            "color": "#0033A0",
+            "url": "https://www.cbs.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873128,
+        "game_date": "2026-12-20",
+        "game_time_utc": "2026-12-20T18:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 23,
+          "name": "Pittsburgh Steelers",
+          "abbreviation": "PIT"
+        },
+        "away_team": {
+          "id": 33,
+          "name": "Baltimore Ravens",
+          "abbreviation": "BAL"
+        },
+        "venue": "Acrisure Stadium",
+        "platforms": [
+          {
+            "label": "CBS",
+            "color": "#0033A0",
+            "url": "https://www.cbs.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873134,
+        "game_date": "2026-12-20",
+        "game_time_utc": "2026-12-20T18:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 27,
+          "name": "Tampa Bay Buccaneers",
+          "abbreviation": "TB"
+        },
+        "away_team": {
+          "id": 18,
+          "name": "New Orleans Saints",
+          "abbreviation": "NO"
+        },
+        "venue": "Raymond James Stadium",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873127,
+        "game_date": "2026-12-20",
+        "game_time_utc": "2026-12-20T18:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 28,
+          "name": "Washington Commanders",
+          "abbreviation": "WSH"
+        },
+        "away_team": {
+          "id": 1,
+          "name": "Atlanta Falcons",
+          "abbreviation": "ATL"
+        },
+        "venue": "Northwest Stadium",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873129,
+        "game_date": "2026-12-20",
+        "game_time_utc": "2026-12-20T18:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 29,
+          "name": "Carolina Panthers",
+          "abbreviation": "CAR"
+        },
+        "away_team": {
+          "id": 4,
+          "name": "Cincinnati Bengals",
+          "abbreviation": "CIN"
+        },
+        "venue": "Bank of America Stadium",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873132,
+        "game_date": "2026-12-20",
+        "game_time_utc": "2026-12-20T18:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 34,
+          "name": "Houston Texans",
+          "abbreviation": "HOU"
+        },
+        "away_team": {
+          "id": 30,
+          "name": "Jacksonville Jaguars",
+          "abbreviation": "JAX"
+        },
+        "venue": "Reliant Stadium",
+        "platforms": [
+          {
+            "label": "CBS",
+            "color": "#0033A0",
+            "url": "https://www.cbs.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873135,
+        "game_date": "2026-12-20",
+        "game_time_utc": "2026-12-20T21:05Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 22,
+          "name": "Arizona Cardinals",
+          "abbreviation": "ARI"
+        },
+        "away_team": {
+          "id": 20,
+          "name": "New York Jets",
+          "abbreviation": "NYJ"
+        },
+        "venue": "State Farm Stadium",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873137,
+        "game_date": "2026-12-20",
+        "game_time_utc": "2026-12-20T21:25Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 13,
+          "name": "Las Vegas Raiders",
+          "abbreviation": "LV"
+        },
+        "away_team": {
+          "id": 7,
+          "name": "Denver Broncos",
+          "abbreviation": "DEN"
+        },
+        "venue": "Allegiant Stadium",
+        "platforms": [
+          {
+            "label": "CBS",
+            "color": "#0033A0",
+            "url": "https://www.cbs.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873136,
+        "game_date": "2026-12-20",
+        "game_time_utc": "2026-12-20T21:25Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 14,
+          "name": "Los Angeles Rams",
+          "abbreviation": "LAR"
+        },
+        "away_team": {
+          "id": 6,
+          "name": "Dallas Cowboys",
+          "abbreviation": "DAL"
+        },
+        "venue": "SoFi Stadium",
+        "platforms": [
+          {
+            "label": "CBS",
+            "color": "#0033A0",
+            "url": "https://www.cbs.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873138,
+        "game_date": "2026-12-21",
+        "game_time_utc": "2026-12-21T01:20Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 16,
+          "name": "Minnesota Vikings",
+          "abbreviation": "MIN"
+        },
+        "away_team": {
+          "id": 8,
+          "name": "Detroit Lions",
+          "abbreviation": "DET"
+        },
+        "venue": "U.S. Bank Stadium",
+        "platforms": [
+          {
+            "label": "NBC",
+            "color": "#0B2265",
+            "url": "https://www.nbc.com/"
           }
         ],
         "home_score": null,
