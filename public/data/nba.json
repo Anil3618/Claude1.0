@@ -36,7 +36,7 @@
         "game_pk": 401910116,
         "game_date": "2026-12-16",
         "game_time_utc": "2026-12-16T04:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 22,
           "name": "Portland Trail Blazers",
@@ -55,8 +55,8 @@
             "url": "https://www.nbc.com/"
           }
         ],
-        "home_score": 81,
-        "away_score": 96,
+        "home_score": 111,
+        "away_score": 120,
         "sport": "nba"
       }
     ],
