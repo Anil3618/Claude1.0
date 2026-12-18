@@ -9,7 +9,7 @@
         "game_pk": 401910130,
         "game_date": "2026-12-18",
         "game_time_utc": "2026-12-18T00:00Z",
-        "status": "Halftime",
+        "status": "Final",
         "home_team": {
           "id": 11,
           "name": "Indiana Pacers",
@@ -22,15 +22,15 @@
         },
         "venue": "Gainbridge Fieldhouse",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 100,
+        "away_score": 108,
         "sport": "nba"
       },
       {
         "game_pk": 401910131,
         "game_date": "2026-12-18",
         "game_time_utc": "2026-12-18T00:00Z",
-        "status": "Halftime",
+        "status": "Final",
         "home_team": {
           "id": 20,
           "name": "Philadelphia 76ers",
@@ -49,15 +49,15 @@
             "url": "https://www.nba.com/watch"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 111,
+        "away_score": 108,
         "sport": "nba"
       },
       {
         "game_pk": 401910132,
         "game_date": "2026-12-18",
         "game_time_utc": "2026-12-18T02:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 7,
           "name": "Denver Nuggets",
@@ -70,8 +70,8 @@
         },
         "venue": "Ball Arena",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 115,
+        "away_score": 122,
         "sport": "nba"
       }
     ],
