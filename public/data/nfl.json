@@ -9,7 +9,7 @@
         "game_pk": 401873125,
         "game_date": "2026-12-19",
         "game_time_utc": "2026-12-19T22:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 21,
           "name": "Philadelphia Eagles",
@@ -22,8 +22,8 @@
         },
         "venue": "Lincoln Financial Field",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 10,
+        "away_score": 3,
         "sport": "nfl"
       },
       {
