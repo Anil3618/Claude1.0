@@ -1,38 +1,9 @@
 {
-  "generated_at": "2026-12-18",
+  "generated_at": "2026-12-19",
   "sport": "nfl",
   "label": "NFL",
-  "game_count": 17,
+  "game_count": 19,
   "dates": {
-    "2026-12-17": [
-      {
-        "game_pk": 401873124,
-        "game_date": "2026-12-18",
-        "game_time_utc": "2026-12-18T01:15Z",
-        "status": "Final",
-        "home_team": {
-          "id": 24,
-          "name": "Los Angeles Chargers",
-          "abbreviation": "LAC"
-        },
-        "away_team": {
-          "id": 25,
-          "name": "San Francisco 49ers",
-          "abbreviation": "SF"
-        },
-        "venue": "SoFi Stadium",
-        "platforms": [
-          {
-            "label": "Prime Video",
-            "color": "#00A8E0",
-            "url": "https://www.amazon.com/primevideo"
-          }
-        ],
-        "home_score": 21,
-        "away_score": 31,
-        "sport": "nfl"
-      }
-    ],
     "2026-12-19": [
       {
         "game_pk": 401873125,
@@ -437,6 +408,71 @@
             "url": "https://www.amazon.com/primevideo"
           }
         ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      }
+    ],
+    "2026-12-25": [
+      {
+        "game_pk": 401873141,
+        "game_date": "2026-12-25",
+        "game_time_utc": "2026-12-25T18:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 3,
+          "name": "Chicago Bears",
+          "abbreviation": "CHI"
+        },
+        "away_team": {
+          "id": 9,
+          "name": "Green Bay Packers",
+          "abbreviation": "GB"
+        },
+        "venue": "Soldier Field",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873142,
+        "game_date": "2026-12-25",
+        "game_time_utc": "2026-12-25T21:30Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 7,
+          "name": "Denver Broncos",
+          "abbreviation": "DEN"
+        },
+        "away_team": {
+          "id": 2,
+          "name": "Buffalo Bills",
+          "abbreviation": "BUF"
+        },
+        "venue": "Empower Field at Mile High",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873143,
+        "game_date": "2026-12-26",
+        "game_time_utc": "2026-12-26T01:15Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 26,
+          "name": "Seattle Seahawks",
+          "abbreviation": "SEA"
+        },
+        "away_team": {
+          "id": 14,
+          "name": "Los Angeles Rams",
+          "abbreviation": "LAR"
+        },
+        "venue": "Lumen Field",
+        "platforms": [],
         "home_score": null,
         "away_score": null,
         "sport": "nfl"
