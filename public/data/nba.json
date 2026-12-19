@@ -246,7 +246,7 @@
         "game_pk": 401910144,
         "game_date": "2026-12-19",
         "game_time_utc": "2026-12-19T01:00Z",
-        "status": "End of Period",
+        "status": "Final",
         "home_team": {
           "id": 24,
           "name": "San Antonio Spurs",
@@ -259,8 +259,8 @@
         },
         "venue": "Frost Bank Center",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 107,
+        "away_score": 111,
         "sport": "nba"
       }
     ],
