@@ -1,36 +1,15 @@
 {
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-20",
   "sport": "nfl",
   "label": "NFL",
-  "game_count": 19,
+  "game_count": 21,
   "dates": {
     "2026-12-19": [
-      {
-        "game_pk": 401873125,
-        "game_date": "2026-12-19",
-        "game_time_utc": "2026-12-19T22:00Z",
-        "status": "In Progress",
-        "home_team": {
-          "id": 21,
-          "name": "Philadelphia Eagles",
-          "abbreviation": "PHI"
-        },
-        "away_team": {
-          "id": 26,
-          "name": "Seattle Seahawks",
-          "abbreviation": "SEA"
-        },
-        "venue": "Lincoln Financial Field",
-        "platforms": [],
-        "home_score": 10,
-        "away_score": 3,
-        "sport": "nfl"
-      },
       {
         "game_pk": 401873126,
         "game_date": "2026-12-20",
         "game_time_utc": "2026-12-20T01:20Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 2,
           "name": "Buffalo Bills",
@@ -49,8 +28,29 @@
             "url": "https://www.cbs.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 7,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873125,
+        "game_date": "2026-12-19",
+        "game_time_utc": "2026-12-19T22:00Z",
+        "status": "Final",
+        "home_team": {
+          "id": 21,
+          "name": "Philadelphia Eagles",
+          "abbreviation": "PHI"
+        },
+        "away_team": {
+          "id": 26,
+          "name": "Seattle Seahawks",
+          "abbreviation": "SEA"
+        },
+        "venue": "Lincoln Financial Field",
+        "platforms": [],
+        "home_score": 17,
+        "away_score": 25,
         "sport": "nfl"
       }
     ],
@@ -472,6 +472,50 @@
           "abbreviation": "LAR"
         },
         "venue": "Lumen Field",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      }
+    ],
+    "2026-12-26": [
+      {
+        "game_pk": 401873145,
+        "game_date": "2026-12-26",
+        "game_time_utc": "2026-12-26T21:30Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 11,
+          "name": "Indianapolis Colts",
+          "abbreviation": "IND"
+        },
+        "away_team": {
+          "id": 4,
+          "name": "Cincinnati Bengals",
+          "abbreviation": "CIN"
+        },
+        "venue": "Lucas Oil Stadium",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873147,
+        "game_date": "2026-12-27",
+        "game_time_utc": "2026-12-27T01:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 16,
+          "name": "Minnesota Vikings",
+          "abbreviation": "MIN"
+        },
+        "away_team": {
+          "id": 28,
+          "name": "Washington Commanders",
+          "abbreviation": "WSH"
+        },
+        "venue": "U.S. Bank Stadium",
         "platforms": [],
         "home_score": null,
         "away_score": null,

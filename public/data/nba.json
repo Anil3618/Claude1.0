@@ -1,275 +1,15 @@
 {
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-20",
   "sport": "nba",
   "label": "NBA",
-  "game_count": 59,
+  "game_count": 55,
   "dates": {
-    "2026-12-18": [
-      {
-        "game_pk": 401910133,
-        "game_date": "2026-12-19",
-        "game_time_utc": "2026-12-19T00:00Z",
-        "status": "Final",
-        "home_team": {
-          "id": 30,
-          "name": "Charlotte Hornets",
-          "abbreviation": "CHA"
-        },
-        "away_team": {
-          "id": 25,
-          "name": "Oklahoma City Thunder",
-          "abbreviation": "OKC"
-        },
-        "venue": "Spectrum Center",
-        "platforms": [],
-        "home_score": 121,
-        "away_score": 109,
-        "sport": "nba"
-      },
-      {
-        "game_pk": 401910135,
-        "game_date": "2026-12-19",
-        "game_time_utc": "2026-12-19T00:00Z",
-        "status": "Final",
-        "home_team": {
-          "id": 27,
-          "name": "Washington Wizards",
-          "abbreviation": "WSH"
-        },
-        "away_team": {
-          "id": 18,
-          "name": "New York Knicks",
-          "abbreviation": "NY"
-        },
-        "venue": "Capital One Arena",
-        "platforms": [],
-        "home_score": 108,
-        "away_score": 105,
-        "sport": "nba"
-      },
-      {
-        "game_pk": 401910139,
-        "game_date": "2026-12-19",
-        "game_time_utc": "2026-12-19T00:00Z",
-        "status": "Final",
-        "home_team": {
-          "id": 28,
-          "name": "Toronto Raptors",
-          "abbreviation": "TOR"
-        },
-        "away_team": {
-          "id": 9,
-          "name": "Golden State Warriors",
-          "abbreviation": "GS"
-        },
-        "venue": "Scotiabank Arena",
-        "platforms": [
-          {
-            "label": "Prime Video",
-            "color": "#00A8E0",
-            "url": "https://www.amazon.com/primevideo"
-          }
-        ],
-        "home_score": 115,
-        "away_score": 112,
-        "sport": "nba"
-      },
-      {
-        "game_pk": 401910136,
-        "game_date": "2026-12-19",
-        "game_time_utc": "2026-12-19T00:30Z",
-        "status": "Final",
-        "home_team": {
-          "id": 2,
-          "name": "Boston Celtics",
-          "abbreviation": "BOS"
-        },
-        "away_team": {
-          "id": 26,
-          "name": "Utah Jazz",
-          "abbreviation": "UTAH"
-        },
-        "venue": "TD Garden",
-        "platforms": [],
-        "home_score": 144,
-        "away_score": 129,
-        "sport": "nba"
-      },
-      {
-        "game_pk": 401910137,
-        "game_date": "2026-12-19",
-        "game_time_utc": "2026-12-19T00:30Z",
-        "status": "Final",
-        "home_team": {
-          "id": 17,
-          "name": "Brooklyn Nets",
-          "abbreviation": "BKN"
-        },
-        "away_team": {
-          "id": 19,
-          "name": "Orlando Magic",
-          "abbreviation": "ORL"
-        },
-        "venue": "Barclays Center",
-        "platforms": [],
-        "home_score": 97,
-        "away_score": 101,
-        "sport": "nba"
-      },
-      {
-        "game_pk": 401910138,
-        "game_date": "2026-12-19",
-        "game_time_utc": "2026-12-19T00:30Z",
-        "status": "Final",
-        "home_team": {
-          "id": 8,
-          "name": "Detroit Pistons",
-          "abbreviation": "DET"
-        },
-        "away_team": {
-          "id": 5,
-          "name": "Cleveland Cavaliers",
-          "abbreviation": "CLE"
-        },
-        "venue": "Little Caesars Arena",
-        "platforms": [],
-        "home_score": 118,
-        "away_score": 109,
-        "sport": "nba"
-      },
-      {
-        "game_pk": 401910134,
-        "game_date": "2026-12-19",
-        "game_time_utc": "2026-12-19T01:00Z",
-        "status": "Final",
-        "home_team": {
-          "id": 14,
-          "name": "Miami Heat",
-          "abbreviation": "MIA"
-        },
-        "away_team": {
-          "id": 12,
-          "name": "LA Clippers",
-          "abbreviation": "LAC"
-        },
-        "venue": "Kaseya Center",
-        "platforms": [],
-        "home_score": 117,
-        "away_score": 106,
-        "sport": "nba"
-      },
-      {
-        "game_pk": 401910140,
-        "game_date": "2026-12-19",
-        "game_time_utc": "2026-12-19T01:00Z",
-        "status": "Final",
-        "home_team": {
-          "id": 29,
-          "name": "Memphis Grizzlies",
-          "abbreviation": "MEM"
-        },
-        "away_team": {
-          "id": 10,
-          "name": "Houston Rockets",
-          "abbreviation": "HOU"
-        },
-        "venue": "FedExForum",
-        "platforms": [],
-        "home_score": 104,
-        "away_score": 131,
-        "sport": "nba"
-      },
-      {
-        "game_pk": 401910141,
-        "game_date": "2026-12-19",
-        "game_time_utc": "2026-12-19T01:00Z",
-        "status": "Final",
-        "home_team": {
-          "id": 15,
-          "name": "Milwaukee Bucks",
-          "abbreviation": "MIL"
-        },
-        "away_team": {
-          "id": 21,
-          "name": "Phoenix Suns",
-          "abbreviation": "PHX"
-        },
-        "venue": "Fiserv Forum",
-        "platforms": [],
-        "home_score": 113,
-        "away_score": 119,
-        "sport": "nba"
-      },
-      {
-        "game_pk": 401910142,
-        "game_date": "2026-12-19",
-        "game_time_utc": "2026-12-19T01:00Z",
-        "status": "Final",
-        "home_team": {
-          "id": 16,
-          "name": "Minnesota Timberwolves",
-          "abbreviation": "MIN"
-        },
-        "away_team": {
-          "id": 13,
-          "name": "Los Angeles Lakers",
-          "abbreviation": "LAL"
-        },
-        "venue": "Target Center",
-        "platforms": [],
-        "home_score": 116,
-        "away_score": 131,
-        "sport": "nba"
-      },
-      {
-        "game_pk": 401910143,
-        "game_date": "2026-12-19",
-        "game_time_utc": "2026-12-19T01:00Z",
-        "status": "Final",
-        "home_team": {
-          "id": 3,
-          "name": "New Orleans Pelicans",
-          "abbreviation": "NO"
-        },
-        "away_team": {
-          "id": 23,
-          "name": "Sacramento Kings",
-          "abbreviation": "SAC"
-        },
-        "venue": "Smoothie King Center",
-        "platforms": [],
-        "home_score": 112,
-        "away_score": 123,
-        "sport": "nba"
-      },
-      {
-        "game_pk": 401910144,
-        "game_date": "2026-12-19",
-        "game_time_utc": "2026-12-19T01:00Z",
-        "status": "Final",
-        "home_team": {
-          "id": 24,
-          "name": "San Antonio Spurs",
-          "abbreviation": "SA"
-        },
-        "away_team": {
-          "id": 4,
-          "name": "Chicago Bulls",
-          "abbreviation": "CHI"
-        },
-        "venue": "Frost Bank Center",
-        "platforms": [],
-        "home_score": 107,
-        "away_score": 111,
-        "sport": "nba"
-      }
-    ],
     "2026-12-19": [
       {
         "game_pk": 401910145,
         "game_date": "2026-12-19",
         "game_time_utc": "2026-12-19T23:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 30,
           "name": "Charlotte Hornets",
@@ -282,15 +22,15 @@
         },
         "venue": "Spectrum Center",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 108,
+        "away_score": 116,
         "sport": "nba"
       },
       {
         "game_pk": 401910146,
         "game_date": "2026-12-20",
         "game_time_utc": "2026-12-20T00:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 1,
           "name": "Atlanta Hawks",
@@ -303,15 +43,15 @@
         },
         "venue": "State Farm Arena",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 70,
+        "away_score": 61,
         "sport": "nba"
       },
       {
         "game_pk": 401910147,
         "game_date": "2026-12-20",
         "game_time_utc": "2026-12-20T01:00Z",
-        "status": "Scheduled",
+        "status": "End of Period",
         "home_team": {
           "id": 6,
           "name": "Dallas Mavericks",
@@ -1349,6 +1089,182 @@
             "url": "https://www.espn.com/watch/"
           }
         ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nba"
+      }
+    ],
+    "2026-12-26": [
+      {
+        "game_pk": 401910187,
+        "game_date": "2026-12-26",
+        "game_time_utc": "2026-12-26T18:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 27,
+          "name": "Washington Wizards",
+          "abbreviation": "WSH"
+        },
+        "away_team": {
+          "id": 22,
+          "name": "Portland Trail Blazers",
+          "abbreviation": "POR"
+        },
+        "venue": "Capital One Arena",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nba"
+      },
+      {
+        "game_pk": 401910188,
+        "game_date": "2026-12-26",
+        "game_time_utc": "2026-12-26T20:30Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 1,
+          "name": "Atlanta Hawks",
+          "abbreviation": "ATL"
+        },
+        "away_team": {
+          "id": 30,
+          "name": "Charlotte Hornets",
+          "abbreviation": "CHA"
+        },
+        "venue": "State Farm Arena",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nba"
+      },
+      {
+        "game_pk": 401910189,
+        "game_date": "2026-12-26",
+        "game_time_utc": "2026-12-26T22:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 26,
+          "name": "Utah Jazz",
+          "abbreviation": "UTAH"
+        },
+        "away_team": {
+          "id": 11,
+          "name": "Indiana Pacers",
+          "abbreviation": "IND"
+        },
+        "venue": "Delta Center",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nba"
+      },
+      {
+        "game_pk": 401910190,
+        "game_date": "2026-12-26",
+        "game_time_utc": "2026-12-26T23:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 17,
+          "name": "Brooklyn Nets",
+          "abbreviation": "BKN"
+        },
+        "away_team": {
+          "id": 3,
+          "name": "New Orleans Pelicans",
+          "abbreviation": "NO"
+        },
+        "venue": "Barclays Center",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nba"
+      },
+      {
+        "game_pk": 401910191,
+        "game_date": "2026-12-27",
+        "game_time_utc": "2026-12-27T00:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 19,
+          "name": "Orlando Magic",
+          "abbreviation": "ORL"
+        },
+        "away_team": {
+          "id": 28,
+          "name": "Toronto Raptors",
+          "abbreviation": "TOR"
+        },
+        "venue": "Kia Center",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nba"
+      },
+      {
+        "game_pk": 401910192,
+        "game_date": "2026-12-27",
+        "game_time_utc": "2026-12-27T01:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 4,
+          "name": "Chicago Bulls",
+          "abbreviation": "CHI"
+        },
+        "away_team": {
+          "id": 8,
+          "name": "Detroit Pistons",
+          "abbreviation": "DET"
+        },
+        "venue": "United Center",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nba"
+      },
+      {
+        "game_pk": 401910193,
+        "game_date": "2026-12-27",
+        "game_time_utc": "2026-12-27T01:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 6,
+          "name": "Dallas Mavericks",
+          "abbreviation": "DAL"
+        },
+        "away_team": {
+          "id": 21,
+          "name": "Phoenix Suns",
+          "abbreviation": "PHX"
+        },
+        "venue": "American Airlines Center",
+        "platforms": [
+          {
+            "label": "NBA TV",
+            "color": "#1D428A",
+            "url": "https://www.nba.com/watch"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nba"
+      },
+      {
+        "game_pk": 401910194,
+        "game_date": "2026-12-27",
+        "game_time_utc": "2026-12-27T03:30Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 12,
+          "name": "LA Clippers",
+          "abbreviation": "LAC"
+        },
+        "away_team": {
+          "id": 29,
+          "name": "Memphis Grizzlies",
+          "abbreviation": "MEM"
+        },
+        "venue": "Intuit Dome",
+        "platforms": [],
         "home_score": null,
         "away_score": null,
         "sport": "nba"
