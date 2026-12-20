@@ -6,33 +6,6 @@
   "dates": {
     "2026-12-19": [
       {
-        "game_pk": 401873126,
-        "game_date": "2026-12-20",
-        "game_time_utc": "2026-12-20T01:20Z",
-        "status": "In Progress",
-        "home_team": {
-          "id": 2,
-          "name": "Buffalo Bills",
-          "abbreviation": "BUF"
-        },
-        "away_team": {
-          "id": 3,
-          "name": "Chicago Bears",
-          "abbreviation": "CHI"
-        },
-        "venue": "Highmark Stadium",
-        "platforms": [
-          {
-            "label": "CBS",
-            "color": "#0033A0",
-            "url": "https://www.cbs.com/"
-          }
-        ],
-        "home_score": 0,
-        "away_score": 7,
-        "sport": "nfl"
-      },
-      {
         "game_pk": 401873125,
         "game_date": "2026-12-19",
         "game_time_utc": "2026-12-19T22:00Z",
@@ -51,6 +24,33 @@
         "platforms": [],
         "home_score": 17,
         "away_score": 25,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873126,
+        "game_date": "2026-12-20",
+        "game_time_utc": "2026-12-20T01:20Z",
+        "status": "Final",
+        "home_team": {
+          "id": 2,
+          "name": "Buffalo Bills",
+          "abbreviation": "BUF"
+        },
+        "away_team": {
+          "id": 3,
+          "name": "Chicago Bears",
+          "abbreviation": "CHI"
+        },
+        "venue": "Highmark Stadium",
+        "platforms": [
+          {
+            "label": "CBS",
+            "color": "#0033A0",
+            "url": "https://www.cbs.com/"
+          }
+        ],
+        "home_score": 34,
+        "away_score": 28,
         "sport": "nfl"
       }
     ],

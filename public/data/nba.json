@@ -9,7 +9,7 @@
         "game_pk": 401910145,
         "game_date": "2026-12-19",
         "game_time_utc": "2026-12-19T23:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 30,
           "name": "Charlotte Hornets",
@@ -23,14 +23,14 @@
         "venue": "Spectrum Center",
         "platforms": [],
         "home_score": 108,
-        "away_score": 116,
+        "away_score": 119,
         "sport": "nba"
       },
       {
         "game_pk": 401910146,
         "game_date": "2026-12-20",
         "game_time_utc": "2026-12-20T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 1,
           "name": "Atlanta Hawks",
@@ -43,15 +43,15 @@
         },
         "venue": "State Farm Arena",
         "platforms": [],
-        "home_score": 70,
-        "away_score": 61,
+        "home_score": 99,
+        "away_score": 91,
         "sport": "nba"
       },
       {
         "game_pk": 401910147,
         "game_date": "2026-12-20",
         "game_time_utc": "2026-12-20T01:00Z",
-        "status": "End of Period",
+        "status": "Final",
         "home_team": {
           "id": 6,
           "name": "Dallas Mavericks",
@@ -64,15 +64,15 @@
         },
         "venue": "American Airlines Center",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 128,
+        "away_score": 107,
         "sport": "nba"
       },
       {
         "game_pk": 401910148,
         "game_date": "2026-12-20",
         "game_time_utc": "2026-12-20T02:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 7,
           "name": "Denver Nuggets",
@@ -91,8 +91,8 @@
             "url": "https://www.nba.com/watch"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 106,
+        "away_score": 114,
         "sport": "nba"
       }
     ],

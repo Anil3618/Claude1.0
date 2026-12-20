@@ -84,7 +84,7 @@
         "game_pk": 401892964,
         "game_date": "2026-12-20",
         "game_time_utc": "2026-12-20T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 21,
           "name": "Toronto Maple Leafs",
@@ -104,14 +104,14 @@
           }
         ],
         "home_score": 1,
-        "away_score": 2,
+        "away_score": 5,
         "sport": "nhl"
       },
       {
         "game_pk": 401892965,
         "game_date": "2026-12-20",
         "game_time_utc": "2026-12-20T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 23,
           "name": "Washington Capitals",
@@ -130,15 +130,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": 1,
-        "away_score": 1,
+        "home_score": 2,
+        "away_score": 5,
         "sport": "nhl"
       },
       {
         "game_pk": 401892966,
         "game_date": "2026-12-20",
         "game_time_utc": "2026-12-20T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 29,
           "name": "Columbus Blue Jackets",
@@ -157,15 +157,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": 1,
-        "away_score": 2,
+        "home_score": 6,
+        "away_score": 5,
         "sport": "nhl"
       },
       {
         "game_pk": 401892967,
         "game_date": "2026-12-20",
         "game_time_utc": "2026-12-20T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 30,
           "name": "Minnesota Wild",
@@ -184,15 +184,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": 0,
-        "away_score": 2,
+        "home_score": 3,
+        "away_score": 4,
         "sport": "nhl"
       },
       {
         "game_pk": 401892968,
         "game_date": "2026-12-20",
         "game_time_utc": "2026-12-20T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 28,
           "name": "Winnipeg Jets",
@@ -211,15 +211,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": 3,
-        "away_score": 1,
+        "home_score": 4,
+        "away_score": 2,
         "sport": "nhl"
       },
       {
         "game_pk": 401892969,
         "game_date": "2026-12-20",
         "game_time_utc": "2026-12-20T03:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 22,
           "name": "Vancouver Canucks",
@@ -238,8 +238,8 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 1,
+        "away_score": 2,
         "sport": "nhl"
       }
     ],
