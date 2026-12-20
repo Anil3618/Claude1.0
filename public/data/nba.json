@@ -101,7 +101,7 @@
         "game_pk": 401910149,
         "game_date": "2026-12-20",
         "game_time_utc": "2026-12-20T20:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 17,
           "name": "Brooklyn Nets",
@@ -114,15 +114,15 @@
         },
         "venue": "Barclays Center",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 79,
+        "away_score": 79,
         "sport": "nba"
       },
       {
         "game_pk": 401910150,
         "game_date": "2026-12-20",
         "game_time_utc": "2026-12-20T20:30Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 28,
           "name": "Toronto Raptors",
@@ -135,15 +135,15 @@
         },
         "venue": "Scotiabank Arena",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 54,
+        "away_score": 69,
         "sport": "nba"
       },
       {
         "game_pk": 401910151,
         "game_date": "2026-12-20",
         "game_time_utc": "2026-12-20T21:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 29,
           "name": "Memphis Grizzlies",
@@ -156,8 +156,8 @@
         },
         "venue": "FedExForum",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 44,
+        "away_score": 41,
         "sport": "nba"
       },
       {
