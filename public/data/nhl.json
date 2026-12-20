@@ -248,16 +248,16 @@
         "game_pk": 401891811,
         "game_date": "2026-12-20",
         "game_time_utc": "2026-12-20T13:00Z",
-        "status": "Scheduled",
+        "status": "End of Period",
         "home_team": {
-          "id": 14,
-          "name": "Ottawa Senators",
-          "abbreviation": "OTT"
-        },
-        "away_team": {
           "id": 4,
           "name": "Chicago Blackhawks",
           "abbreviation": "CHI"
+        },
+        "away_team": {
+          "id": 14,
+          "name": "Ottawa Senators",
+          "abbreviation": "OTT"
         },
         "venue": "PSD Bank Dome",
         "platforms": [
