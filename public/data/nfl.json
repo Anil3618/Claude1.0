@@ -6,33 +6,6 @@
   "dates": {
     "2026-12-20": [
       {
-        "game_pk": 401873138,
-        "game_date": "2026-12-21",
-        "game_time_utc": "2026-12-21T01:20Z",
-        "status": "In Progress",
-        "home_team": {
-          "id": 16,
-          "name": "Minnesota Vikings",
-          "abbreviation": "MIN"
-        },
-        "away_team": {
-          "id": 8,
-          "name": "Detroit Lions",
-          "abbreviation": "DET"
-        },
-        "venue": "U.S. Bank Stadium",
-        "platforms": [
-          {
-            "label": "NBC",
-            "color": "#0B2265",
-            "url": "https://www.nbc.com/"
-          }
-        ],
-        "home_score": 7,
-        "away_score": 3,
-        "sport": "nfl"
-      },
-      {
         "game_pk": 401873133,
         "game_date": "2026-12-20",
         "game_time_utc": "2026-12-20T18:00Z",
@@ -297,6 +270,33 @@
         ],
         "home_score": 30,
         "away_score": 23,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873138,
+        "game_date": "2026-12-21",
+        "game_time_utc": "2026-12-21T01:20Z",
+        "status": "Final",
+        "home_team": {
+          "id": 16,
+          "name": "Minnesota Vikings",
+          "abbreviation": "MIN"
+        },
+        "away_team": {
+          "id": 8,
+          "name": "Detroit Lions",
+          "abbreviation": "DET"
+        },
+        "venue": "U.S. Bank Stadium",
+        "platforms": [
+          {
+            "label": "NBC",
+            "color": "#0B2265",
+            "url": "https://www.nbc.com/"
+          }
+        ],
+        "home_score": 24,
+        "away_score": 27,
         "sport": "nfl"
       }
     ],

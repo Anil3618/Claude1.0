@@ -114,7 +114,7 @@
         "game_pk": 401910154,
         "game_date": "2026-12-21",
         "game_time_utc": "2026-12-21T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 1,
           "name": "Atlanta Hawks",
@@ -127,15 +127,15 @@
         },
         "venue": "State Farm Arena",
         "platforms": [],
-        "home_score": 81,
-        "away_score": 80,
+        "home_score": 110,
+        "away_score": 120,
         "sport": "nba"
       },
       {
         "game_pk": 401910155,
         "game_date": "2026-12-21",
         "game_time_utc": "2026-12-21T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 3,
           "name": "New Orleans Pelicans",
@@ -148,15 +148,15 @@
         },
         "venue": "Smoothie King Center",
         "platforms": [],
-        "home_score": 58,
-        "away_score": 76,
+        "home_score": 96,
+        "away_score": 109,
         "sport": "nba"
       },
       {
         "game_pk": 401910156,
         "game_date": "2026-12-21",
         "game_time_utc": "2026-12-21T01:00Z",
-        "status": "End of Period",
+        "status": "Final",
         "home_team": {
           "id": 2,
           "name": "Boston Celtics",
@@ -169,15 +169,15 @@
         },
         "venue": "TD Garden",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 118,
+        "away_score": 115,
         "sport": "nba"
       },
       {
         "game_pk": 401910157,
         "game_date": "2026-12-21",
         "game_time_utc": "2026-12-21T01:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 15,
           "name": "Milwaukee Bucks",
@@ -190,15 +190,15 @@
         },
         "venue": "Fiserv Forum",
         "platforms": [],
-        "home_score": 34,
-        "away_score": 31,
+        "home_score": 101,
+        "away_score": 116,
         "sport": "nba"
       },
       {
         "game_pk": 401910158,
         "game_date": "2026-12-21",
         "game_time_utc": "2026-12-21T03:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 12,
           "name": "LA Clippers",
@@ -211,8 +211,8 @@
         },
         "venue": "Intuit Dome",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 124,
+        "away_score": 132,
         "sport": "nba"
       }
     ],
