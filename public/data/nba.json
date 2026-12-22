@@ -9,7 +9,7 @@
         "game_pk": 401910159,
         "game_date": "2026-12-22",
         "game_time_utc": "2026-12-22T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 30,
           "name": "Charlotte Hornets",
@@ -22,15 +22,15 @@
         },
         "venue": "Spectrum Center",
         "platforms": [],
-        "home_score": 61,
-        "away_score": 55,
+        "home_score": 107,
+        "away_score": 96,
         "sport": "nba"
       },
       {
         "game_pk": 401910160,
         "game_date": "2026-12-22",
         "game_time_utc": "2026-12-22T00:00Z",
-        "status": "Halftime",
+        "status": "Final",
         "home_team": {
           "id": 5,
           "name": "Cleveland Cavaliers",
@@ -43,15 +43,15 @@
         },
         "venue": "Rocket Arena",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 107,
+        "away_score": 100,
         "sport": "nba"
       },
       {
         "game_pk": 401910161,
         "game_date": "2026-12-22",
         "game_time_utc": "2026-12-22T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 19,
           "name": "Orlando Magic",
@@ -64,15 +64,15 @@
         },
         "venue": "Kia Center",
         "platforms": [],
-        "home_score": 66,
-        "away_score": 44,
+        "home_score": 136,
+        "away_score": 103,
         "sport": "nba"
       },
       {
         "game_pk": 401910162,
         "game_date": "2026-12-22",
         "game_time_utc": "2026-12-22T00:30Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 17,
           "name": "Brooklyn Nets",
@@ -85,15 +85,15 @@
         },
         "venue": "Barclays Center",
         "platforms": [],
-        "home_score": 32,
-        "away_score": 26,
+        "home_score": 112,
+        "away_score": 95,
         "sport": "nba"
       },
       {
         "game_pk": 401910163,
         "game_date": "2026-12-22",
         "game_time_utc": "2026-12-22T00:30Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 14,
           "name": "Miami Heat",
@@ -106,15 +106,15 @@
         },
         "venue": "Kaseya Center",
         "platforms": [],
-        "home_score": 43,
-        "away_score": 30,
+        "home_score": 128,
+        "away_score": 122,
         "sport": "nba"
       },
       {
         "game_pk": 401910164,
         "game_date": "2026-12-22",
         "game_time_utc": "2026-12-22T01:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 16,
           "name": "Minnesota Timberwolves",
@@ -127,15 +127,15 @@
         },
         "venue": "Target Center",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 113,
+        "away_score": 119,
         "sport": "nba"
       },
       {
         "game_pk": 401910165,
         "game_date": "2026-12-22",
         "game_time_utc": "2026-12-22T01:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 3,
           "name": "New Orleans Pelicans",
@@ -148,15 +148,15 @@
         },
         "venue": "Smoothie King Center",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 90,
+        "away_score": 102,
         "sport": "nba"
       },
       {
         "game_pk": 401910166,
         "game_date": "2026-12-22",
         "game_time_utc": "2026-12-22T01:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 24,
           "name": "San Antonio Spurs",
@@ -169,15 +169,15 @@
         },
         "venue": "Frost Bank Center",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 118,
+        "away_score": 103,
         "sport": "nba"
       },
       {
         "game_pk": 401910167,
         "game_date": "2026-12-22",
         "game_time_utc": "2026-12-22T03:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 13,
           "name": "Los Angeles Lakers",
@@ -196,15 +196,15 @@
             "url": "https://www.nba.com/watch"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 109,
+        "away_score": 108,
         "sport": "nba"
       },
       {
         "game_pk": 401910168,
         "game_date": "2026-12-22",
         "game_time_utc": "2026-12-22T03:30Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 12,
           "name": "LA Clippers",
@@ -217,8 +217,8 @@
         },
         "venue": "Intuit Dome",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 88,
+        "away_score": 126,
         "sport": "nba"
       }
     ],
