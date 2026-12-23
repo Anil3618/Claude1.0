@@ -9,7 +9,7 @@
         "game_pk": 401910169,
         "game_date": "2026-12-23",
         "game_time_utc": "2026-12-23T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 27,
           "name": "Washington Wizards",
@@ -22,15 +22,15 @@
         },
         "venue": "Capital One Arena",
         "platforms": [],
-        "home_score": 73,
-        "away_score": 74,
+        "home_score": 109,
+        "away_score": 102,
         "sport": "nba"
       },
       {
         "game_pk": 401910170,
         "game_date": "2026-12-23",
         "game_time_utc": "2026-12-23T01:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 25,
           "name": "Oklahoma City Thunder",
@@ -49,15 +49,15 @@
             "url": "https://www.nbc.com/"
           }
         ],
-        "home_score": 41,
-        "away_score": 40,
+        "home_score": 117,
+        "away_score": 127,
         "sport": "nba"
       },
       {
         "game_pk": 401910171,
         "game_date": "2026-12-23",
         "game_time_utc": "2026-12-23T03:30Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 9,
           "name": "Golden State Warriors",
@@ -76,8 +76,8 @@
             "url": "https://www.nbc.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 118,
+        "away_score": 128,
         "sport": "nba"
       }
     ],

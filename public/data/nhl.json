@@ -9,7 +9,7 @@
         "game_pk": 401892983,
         "game_date": "2026-12-23",
         "game_time_utc": "2026-12-23T00:00Z",
-        "status": "End of Period",
+        "status": "Final",
         "home_team": {
           "id": 20,
           "name": "Tampa Bay Lightning",
@@ -33,15 +33,15 @@
             "url": "https://www.trutv.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 1,
+        "away_score": 2,
         "sport": "nhl"
       },
       {
         "game_pk": 401892984,
         "game_date": "2026-12-23",
         "game_time_utc": "2026-12-23T00:00Z",
-        "status": "End of Period",
+        "status": "Final",
         "home_team": {
           "id": 12,
           "name": "New York Islanders",
@@ -60,15 +60,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 5,
+        "away_score": 2,
         "sport": "nhl"
       },
       {
         "game_pk": 401892985,
         "game_date": "2026-12-23",
         "game_time_utc": "2026-12-23T00:00Z",
-        "status": "End of Period",
+        "status": "Final",
         "home_team": {
           "id": 13,
           "name": "New York Rangers",
@@ -87,15 +87,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 3,
+        "away_score": 2,
         "sport": "nhl"
       },
       {
         "game_pk": 401892986,
         "game_date": "2026-12-23",
         "game_time_utc": "2026-12-23T00:00Z",
-        "status": "End of Period",
+        "status": "Final",
         "home_team": {
           "id": 16,
           "name": "Pittsburgh Penguins",
@@ -114,15 +114,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 3,
+        "away_score": 4,
         "sport": "nhl"
       },
       {
         "game_pk": 401892987,
         "game_date": "2026-12-23",
         "game_time_utc": "2026-12-23T00:00Z",
-        "status": "End of Period",
+        "status": "Final",
         "home_team": {
           "id": 29,
           "name": "Columbus Blue Jackets",
@@ -141,15 +141,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 4,
+        "away_score": 3,
         "sport": "nhl"
       },
       {
         "game_pk": 401892988,
         "game_date": "2026-12-23",
         "game_time_utc": "2026-12-23T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 5,
           "name": "Detroit Red Wings",
@@ -168,15 +168,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": 3,
-        "away_score": 1,
+        "home_score": 6,
+        "away_score": 3,
         "sport": "nhl"
       },
       {
         "game_pk": 401892989,
         "game_date": "2026-12-23",
         "game_time_utc": "2026-12-23T01:00Z",
-        "status": "End of Period",
+        "status": "Final",
         "home_team": {
           "id": 27,
           "name": "Nashville Predators",
@@ -195,15 +195,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 3,
         "sport": "nhl"
       },
       {
         "game_pk": 401892990,
         "game_date": "2026-12-23",
         "game_time_utc": "2026-12-23T01:00Z",
-        "status": "End of Period",
+        "status": "Final",
         "home_team": {
           "id": 9,
           "name": "Dallas Stars",
@@ -222,15 +222,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 5,
+        "away_score": 2,
         "sport": "nhl"
       },
       {
         "game_pk": 401892991,
         "game_date": "2026-12-23",
         "game_time_utc": "2026-12-23T01:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 30,
           "name": "Minnesota Wild",
@@ -250,14 +250,14 @@
           }
         ],
         "home_score": 3,
-        "away_score": 4,
+        "away_score": 9,
         "sport": "nhl"
       },
       {
         "game_pk": 401892993,
         "game_date": "2026-12-23",
         "game_time_utc": "2026-12-23T02:30Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 25,
           "name": "Anaheim Ducks",
@@ -281,15 +281,15 @@
             "url": "https://www.trutv.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 3,
+        "away_score": 1,
         "sport": "nhl"
       },
       {
         "game_pk": 401892992,
         "game_date": "2026-12-23",
         "game_time_utc": "2026-12-23T02:40Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 124292,
           "name": "Seattle Kraken",
@@ -308,8 +308,8 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 5,
         "sport": "nhl"
       }
     ],
