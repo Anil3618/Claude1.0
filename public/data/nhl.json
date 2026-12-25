@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "sport": "nhl",
   "label": "NHL",
-  "game_count": 41,
+  "game_count": 49,
   "dates": {
     "2026-12-26": [
       {
@@ -1109,6 +1109,229 @@
           "abbreviation": "TOR"
         },
         "venue": "crypto.com Arena",
+        "platforms": [
+          {
+            "label": "ESPN+",
+            "color": "#CC0000",
+            "url": "https://plus.espn.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      }
+    ],
+    "2026-12-31": [
+      {
+        "game_pk": 401893035,
+        "game_date": "2026-12-31",
+        "game_time_utc": "2026-12-31T19:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 14,
+          "name": "Ottawa Senators",
+          "abbreviation": "OTT"
+        },
+        "away_team": {
+          "id": 16,
+          "name": "Pittsburgh Penguins",
+          "abbreviation": "PIT"
+        },
+        "venue": "Canadian Tire Centre",
+        "platforms": [
+          {
+            "label": "ESPN+",
+            "color": "#CC0000",
+            "url": "https://plus.espn.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401893036,
+        "game_date": "2026-12-31",
+        "game_time_utc": "2026-12-31T19:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 5,
+          "name": "Detroit Red Wings",
+          "abbreviation": "DET"
+        },
+        "away_team": {
+          "id": 7,
+          "name": "Carolina Hurricanes",
+          "abbreviation": "CAR"
+        },
+        "venue": "Little Caesars Arena",
+        "platforms": [
+          {
+            "label": "ESPN+",
+            "color": "#CC0000",
+            "url": "https://plus.espn.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401893037,
+        "game_date": "2026-12-31",
+        "game_time_utc": "2026-12-31T19:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 20,
+          "name": "Tampa Bay Lightning",
+          "abbreviation": "TB"
+        },
+        "away_team": {
+          "id": 10,
+          "name": "Montreal Canadiens",
+          "abbreviation": "MTL"
+        },
+        "venue": "Benchmark International Arena",
+        "platforms": [
+          {
+            "label": "ESPN+",
+            "color": "#CC0000",
+            "url": "https://plus.espn.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401893038,
+        "game_date": "2026-12-31",
+        "game_time_utc": "2026-12-31T19:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 29,
+          "name": "Columbus Blue Jackets",
+          "abbreviation": "CBJ"
+        },
+        "away_team": {
+          "id": 23,
+          "name": "Washington Capitals",
+          "abbreviation": "WSH"
+        },
+        "venue": "Nationwide Arena",
+        "platforms": [
+          {
+            "label": "ESPN+",
+            "color": "#CC0000",
+            "url": "https://plus.espn.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401893039,
+        "game_date": "2026-12-31",
+        "game_time_utc": "2026-12-31T20:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 37,
+          "name": "Vegas Golden Knights",
+          "abbreviation": "VGK"
+        },
+        "away_team": {
+          "id": 19,
+          "name": "St. Louis Blues",
+          "abbreviation": "STL"
+        },
+        "venue": "T-Mobile Arena",
+        "platforms": [
+          {
+            "label": "ESPN+",
+            "color": "#CC0000",
+            "url": "https://plus.espn.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401891812,
+        "game_date": "2026-12-31",
+        "game_time_utc": "2026-12-31T23:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 129764,
+          "name": "Utah Mammoth",
+          "abbreviation": "UTA"
+        },
+        "away_team": {
+          "id": 17,
+          "name": "Colorado Avalanche",
+          "abbreviation": "COL"
+        },
+        "venue": "Rice-Eccles Stadium",
+        "platforms": [
+          {
+            "label": "TNT",
+            "color": "#FF8200",
+            "url": "https://www.tntdrama.com/watchtnt"
+          },
+          {
+            "label": "truTV",
+            "color": "#00B4E0",
+            "url": "https://www.trutv.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401893040,
+        "game_date": "2027-01-01",
+        "game_time_utc": "2027-01-01T01:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 3,
+          "name": "Calgary Flames",
+          "abbreviation": "CGY"
+        },
+        "away_team": {
+          "id": 28,
+          "name": "Winnipeg Jets",
+          "abbreviation": "WPG"
+        },
+        "venue": "Scotiabank Saddledome",
+        "platforms": [
+          {
+            "label": "ESPN+",
+            "color": "#CC0000",
+            "url": "https://plus.espn.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401893041,
+        "game_date": "2027-01-01",
+        "game_time_utc": "2027-01-01T02:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 9,
+          "name": "Dallas Stars",
+          "abbreviation": "DAL"
+        },
+        "away_team": {
+          "id": 13,
+          "name": "New York Rangers",
+          "abbreviation": "NYR"
+        },
+        "venue": "American Airlines Center",
         "platforms": [
           {
             "label": "ESPN+",

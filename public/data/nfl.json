@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "sport": "nfl",
   "label": "NFL",
-  "game_count": 16,
+  "game_count": 17,
   "dates": {
     "2026-12-24": [
       {
         "game_pk": 401873140,
         "game_date": "2026-12-25",
         "game_time_utc": "2026-12-25T01:15Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 21,
           "name": "Philadelphia Eagles",
@@ -28,8 +28,8 @@
             "url": "https://www.amazon.com/primevideo"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 6,
+        "away_score": 7,
         "sport": "nfl"
       }
     ],
@@ -390,6 +390,35 @@
             "label": "ABC",
             "color": "#006DB7",
             "url": "https://abc.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      }
+    ],
+    "2026-12-31": [
+      {
+        "game_pk": 401873156,
+        "game_date": "2027-01-01",
+        "game_time_utc": "2027-01-01T01:15Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 4,
+          "name": "Cincinnati Bengals",
+          "abbreviation": "CIN"
+        },
+        "away_team": {
+          "id": 33,
+          "name": "Baltimore Ravens",
+          "abbreviation": "BAL"
+        },
+        "venue": "Paycor Stadium",
+        "platforms": [
+          {
+            "label": "Prime Video",
+            "color": "#00A8E0",
+            "url": "https://www.amazon.com/primevideo"
           }
         ],
         "home_score": null,
