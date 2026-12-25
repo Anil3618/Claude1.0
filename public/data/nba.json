@@ -9,7 +9,7 @@
         "game_pk": 401909097,
         "game_date": "2026-12-25",
         "game_time_utc": "2026-12-25T17:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 18,
           "name": "New York Knicks",
@@ -33,15 +33,15 @@
             "url": "https://www.espn.com/watch/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 91,
+        "away_score": 93,
         "sport": "nba"
       },
       {
         "game_pk": 401909098,
         "game_date": "2026-12-25",
         "game_time_utc": "2026-12-25T19:30Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 2,
           "name": "Boston Celtics",
@@ -65,8 +65,8 @@
             "url": "https://www.espn.com/watch/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 118,
+        "away_score": 77,
         "sport": "nba"
       },
       {

@@ -35,31 +35,10 @@
     ],
     "2026-12-25": [
       {
-        "game_pk": 401873141,
-        "game_date": "2026-12-25",
-        "game_time_utc": "2026-12-25T18:00Z",
-        "status": "Scheduled",
-        "home_team": {
-          "id": 3,
-          "name": "Chicago Bears",
-          "abbreviation": "CHI"
-        },
-        "away_team": {
-          "id": 9,
-          "name": "Green Bay Packers",
-          "abbreviation": "GB"
-        },
-        "venue": "Soldier Field",
-        "platforms": [],
-        "home_score": null,
-        "away_score": null,
-        "sport": "nfl"
-      },
-      {
         "game_pk": 401873142,
         "game_date": "2026-12-25",
         "game_time_utc": "2026-12-25T21:30Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 7,
           "name": "Denver Broncos",
@@ -72,8 +51,29 @@
         },
         "venue": "Empower Field at Mile High",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 3,
+        "away_score": 0,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873141,
+        "game_date": "2026-12-25",
+        "game_time_utc": "2026-12-25T18:00Z",
+        "status": "Final",
+        "home_team": {
+          "id": 3,
+          "name": "Chicago Bears",
+          "abbreviation": "CHI"
+        },
+        "away_team": {
+          "id": 9,
+          "name": "Green Bay Packers",
+          "abbreviation": "GB"
+        },
+        "venue": "Soldier Field",
+        "platforms": [],
+        "home_score": 21,
+        "away_score": 19,
         "sport": "nfl"
       },
       {
