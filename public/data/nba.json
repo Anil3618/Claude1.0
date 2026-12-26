@@ -105,7 +105,7 @@
         "game_pk": 401909100,
         "game_date": "2026-12-26",
         "game_time_utc": "2026-12-26T01:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 16,
           "name": "Minnesota Timberwolves",
@@ -129,15 +129,15 @@
             "url": "https://www.espn.com/watch/"
           }
         ],
-        "home_score": 47,
-        "away_score": 42,
+        "home_score": 107,
+        "away_score": 114,
         "sport": "nba"
       },
       {
         "game_pk": 401909101,
         "game_date": "2026-12-26",
         "game_time_utc": "2026-12-26T03:30Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 9,
           "name": "Golden State Warriors",
@@ -161,8 +161,8 @@
             "url": "https://www.espn.com/watch/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 108,
+        "away_score": 116,
         "sport": "nba"
       }
     ],
