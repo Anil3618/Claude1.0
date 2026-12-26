@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "sport": "nhl",
   "label": "NHL",
-  "game_count": 49,
+  "game_count": 54,
   "dates": {
     "2026-12-26": [
       {
@@ -1339,6 +1339,113 @@
             "url": "https://plus.espn.com/"
           }
         ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      }
+    ],
+    "2027-01-01": [
+      {
+        "game_pk": 401893042,
+        "game_date": "2027-01-01",
+        "game_time_utc": "2027-01-01T19:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 27,
+          "name": "Nashville Predators",
+          "abbreviation": "NSH"
+        },
+        "away_team": {
+          "id": 26,
+          "name": "Florida Panthers",
+          "abbreviation": "FLA"
+        },
+        "venue": "Bridgestone Arena",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401893043,
+        "game_date": "2027-01-01",
+        "game_time_utc": "2027-01-01T20:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 4,
+          "name": "Chicago Blackhawks",
+          "abbreviation": "CHI"
+        },
+        "away_team": {
+          "id": 1,
+          "name": "Boston Bruins",
+          "abbreviation": "BOS"
+        },
+        "venue": "United Center",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401893044,
+        "game_date": "2027-01-01",
+        "game_time_utc": "2027-01-01T21:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 25,
+          "name": "Anaheim Ducks",
+          "abbreviation": "ANA"
+        },
+        "away_team": {
+          "id": 11,
+          "name": "New Jersey Devils",
+          "abbreviation": "NJ"
+        },
+        "venue": "Honda Center",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401893045,
+        "game_date": "2027-01-01",
+        "game_time_utc": "2027-01-01T21:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 18,
+          "name": "San Jose Sharks",
+          "abbreviation": "SJ"
+        },
+        "away_team": {
+          "id": 15,
+          "name": "Philadelphia Flyers",
+          "abbreviation": "PHI"
+        },
+        "venue": "SAP Center at San Jose",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401893046,
+        "game_date": "2027-01-01",
+        "game_time_utc": "2027-01-01T23:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 16,
+          "name": "Pittsburgh Penguins",
+          "abbreviation": "PIT"
+        },
+        "away_team": {
+          "id": 30,
+          "name": "Minnesota Wild",
+          "abbreviation": "MIN"
+        },
+        "venue": "PPG Paints Arena",
+        "platforms": [],
         "home_score": null,
         "away_score": null,
         "sport": "nhl"

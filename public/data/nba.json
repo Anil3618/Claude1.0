@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "sport": "nba",
   "label": "NBA",
-  "game_count": 53,
+  "game_count": 59,
   "dates": {
     "2026-12-25": [
       {
@@ -41,7 +41,7 @@
         "game_pk": 401909098,
         "game_date": "2026-12-25",
         "game_time_utc": "2026-12-25T19:30Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 2,
           "name": "Boston Celtics",
@@ -65,15 +65,15 @@
             "url": "https://www.espn.com/watch/"
           }
         ],
-        "home_score": 118,
-        "away_score": 77,
+        "home_score": 131,
+        "away_score": 85,
         "sport": "nba"
       },
       {
         "game_pk": 401909099,
         "game_date": "2026-12-25",
         "game_time_utc": "2026-12-25T22:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 13,
           "name": "Los Angeles Lakers",
@@ -97,15 +97,15 @@
             "url": "https://www.espn.com/watch/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 104,
+        "away_score": 126,
         "sport": "nba"
       },
       {
         "game_pk": 401909100,
         "game_date": "2026-12-26",
         "game_time_utc": "2026-12-26T01:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 16,
           "name": "Minnesota Timberwolves",
@@ -129,8 +129,8 @@
             "url": "https://www.espn.com/watch/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 47,
+        "away_score": 42,
         "sport": "nba"
       },
       {
@@ -1247,6 +1247,146 @@
             "url": "https://www.nba.com/watch"
           }
         ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nba"
+      }
+    ],
+    "2027-01-01": [
+      {
+        "game_pk": 401910235,
+        "game_date": "2027-01-01",
+        "game_time_utc": "2027-01-01T22:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 27,
+          "name": "Washington Wizards",
+          "abbreviation": "WSH"
+        },
+        "away_team": {
+          "id": 24,
+          "name": "San Antonio Spurs",
+          "abbreviation": "SA"
+        },
+        "venue": "Capital One Arena",
+        "platforms": [
+          {
+            "label": "NBA TV",
+            "color": "#1D428A",
+            "url": "https://www.nba.com/watch"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nba"
+      },
+      {
+        "game_pk": 401910236,
+        "game_date": "2027-01-02",
+        "game_time_utc": "2027-01-02T00:30Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 8,
+          "name": "Detroit Pistons",
+          "abbreviation": "DET"
+        },
+        "away_team": {
+          "id": 19,
+          "name": "Orlando Magic",
+          "abbreviation": "ORL"
+        },
+        "venue": "Little Caesars Arena",
+        "platforms": [
+          {
+            "label": "NBA TV",
+            "color": "#1D428A",
+            "url": "https://www.nba.com/watch"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nba"
+      },
+      {
+        "game_pk": 401910237,
+        "game_date": "2027-01-02",
+        "game_time_utc": "2027-01-02T00:30Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 28,
+          "name": "Toronto Raptors",
+          "abbreviation": "TOR"
+        },
+        "away_team": {
+          "id": 12,
+          "name": "LA Clippers",
+          "abbreviation": "LAC"
+        },
+        "venue": "Scotiabank Arena",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nba"
+      },
+      {
+        "game_pk": 401910238,
+        "game_date": "2027-01-02",
+        "game_time_utc": "2027-01-02T01:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 15,
+          "name": "Milwaukee Bucks",
+          "abbreviation": "MIL"
+        },
+        "away_team": {
+          "id": 20,
+          "name": "Philadelphia 76ers",
+          "abbreviation": "PHI"
+        },
+        "venue": "Fiserv Forum",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nba"
+      },
+      {
+        "game_pk": 401910239,
+        "game_date": "2027-01-02",
+        "game_time_utc": "2027-01-02T01:30Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 10,
+          "name": "Houston Rockets",
+          "abbreviation": "HOU"
+        },
+        "away_team": {
+          "id": 6,
+          "name": "Dallas Mavericks",
+          "abbreviation": "DAL"
+        },
+        "venue": "Toyota Center (Houston)",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nba"
+      },
+      {
+        "game_pk": 401910240,
+        "game_date": "2027-01-02",
+        "game_time_utc": "2027-01-02T02:30Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 26,
+          "name": "Utah Jazz",
+          "abbreviation": "UTAH"
+        },
+        "away_team": {
+          "id": 2,
+          "name": "Boston Celtics",
+          "abbreviation": "BOS"
+        },
+        "venue": "Delta Center",
+        "platforms": [],
         "home_score": null,
         "away_score": null,
         "sport": "nba"
