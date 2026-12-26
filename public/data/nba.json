@@ -171,7 +171,7 @@
         "game_pk": 401910187,
         "game_date": "2026-12-26",
         "game_time_utc": "2026-12-26T18:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 27,
           "name": "Washington Wizards",
@@ -184,15 +184,15 @@
         },
         "venue": "Capital One Arena",
         "platforms": [],
-        "home_score": 90,
-        "away_score": 80,
+        "home_score": 123,
+        "away_score": 113,
         "sport": "nba"
       },
       {
         "game_pk": 401910188,
         "game_date": "2026-12-26",
         "game_time_utc": "2026-12-26T20:30Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 1,
           "name": "Atlanta Hawks",
@@ -205,15 +205,15 @@
         },
         "venue": "State Farm Arena",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 107,
+        "away_score": 111,
         "sport": "nba"
       },
       {
         "game_pk": 401910189,
         "game_date": "2026-12-26",
         "game_time_utc": "2026-12-26T22:00Z",
-        "status": "Scheduled",
+        "status": "Halftime",
         "home_team": {
           "id": 26,
           "name": "Utah Jazz",
@@ -234,7 +234,7 @@
         "game_pk": 401910190,
         "game_date": "2026-12-26",
         "game_time_utc": "2026-12-26T23:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 17,
           "name": "Brooklyn Nets",
@@ -247,8 +247,8 @@
         },
         "venue": "Barclays Center",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 12,
+        "away_score": 3,
         "sport": "nba"
       },
       {
