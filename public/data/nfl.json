@@ -50,154 +50,10 @@
     ],
     "2026-12-27": [
       {
-        "game_pk": 401873146,
-        "game_date": "2026-12-27",
-        "game_time_utc": "2026-12-27T18:00Z",
-        "status": "Scheduled",
-        "home_team": {
-          "id": 1,
-          "name": "Atlanta Falcons",
-          "abbreviation": "ATL"
-        },
-        "away_team": {
-          "id": 27,
-          "name": "Tampa Bay Buccaneers",
-          "abbreviation": "TB"
-        },
-        "venue": "Mercedes-Benz Stadium",
-        "platforms": [
-          {
-            "label": "CBS",
-            "color": "#0033A0",
-            "url": "https://www.cbs.com/"
-          }
-        ],
-        "home_score": null,
-        "away_score": null,
-        "sport": "nfl"
-      },
-      {
-        "game_pk": 401873150,
-        "game_date": "2026-12-27",
-        "game_time_utc": "2026-12-27T18:00Z",
-        "status": "Scheduled",
-        "home_team": {
-          "id": 15,
-          "name": "Miami Dolphins",
-          "abbreviation": "MIA"
-        },
-        "away_team": {
-          "id": 24,
-          "name": "Los Angeles Chargers",
-          "abbreviation": "LAC"
-        },
-        "venue": "Hard Rock Stadium",
-        "platforms": [],
-        "home_score": null,
-        "away_score": null,
-        "sport": "nfl"
-      },
-      {
-        "game_pk": 401873148,
-        "game_date": "2026-12-27",
-        "game_time_utc": "2026-12-27T18:00Z",
-        "status": "Scheduled",
-        "home_team": {
-          "id": 18,
-          "name": "New Orleans Saints",
-          "abbreviation": "NO"
-        },
-        "away_team": {
-          "id": 22,
-          "name": "Arizona Cardinals",
-          "abbreviation": "ARI"
-        },
-        "venue": "Caesars Superdome",
-        "platforms": [],
-        "home_score": null,
-        "away_score": null,
-        "sport": "nfl"
-      },
-      {
-        "game_pk": 401873151,
-        "game_date": "2026-12-27",
-        "game_time_utc": "2026-12-27T18:00Z",
-        "status": "Scheduled",
-        "home_team": {
-          "id": 20,
-          "name": "New York Jets",
-          "abbreviation": "NYJ"
-        },
-        "away_team": {
-          "id": 17,
-          "name": "New England Patriots",
-          "abbreviation": "NE"
-        },
-        "venue": "MetLife Stadium",
-        "platforms": [
-          {
-            "label": "CBS",
-            "color": "#0033A0",
-            "url": "https://www.cbs.com/"
-          }
-        ],
-        "home_score": null,
-        "away_score": null,
-        "sport": "nfl"
-      },
-      {
-        "game_pk": 401873144,
-        "game_date": "2026-12-27",
-        "game_time_utc": "2026-12-27T18:00Z",
-        "status": "Scheduled",
-        "home_team": {
-          "id": 23,
-          "name": "Pittsburgh Steelers",
-          "abbreviation": "PIT"
-        },
-        "away_team": {
-          "id": 29,
-          "name": "Carolina Panthers",
-          "abbreviation": "CAR"
-        },
-        "venue": "Acrisure Stadium",
-        "platforms": [],
-        "home_score": null,
-        "away_score": null,
-        "sport": "nfl"
-      },
-      {
-        "game_pk": 401873149,
-        "game_date": "2026-12-27",
-        "game_time_utc": "2026-12-27T18:00Z",
-        "status": "Scheduled",
-        "home_team": {
-          "id": 33,
-          "name": "Baltimore Ravens",
-          "abbreviation": "BAL"
-        },
-        "away_team": {
-          "id": 5,
-          "name": "Cleveland Browns",
-          "abbreviation": "CLE"
-        },
-        "venue": "M&T Bank Stadium",
-        "platforms": [
-          {
-            "label": "CBS",
-            "color": "#0033A0",
-            "url": "https://www.cbs.com/"
-          }
-        ],
-        "home_score": null,
-        "away_score": null,
-        "sport": "nfl"
-      },
-      {
         "game_pk": 401873152,
         "game_date": "2026-12-27",
         "game_time_utc": "2026-12-27T21:05Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 13,
           "name": "Las Vegas Raiders",
@@ -210,15 +66,15 @@
         },
         "venue": "Allegiant Stadium",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 3,
+        "away_score": 0,
         "sport": "nfl"
       },
       {
         "game_pk": 401873153,
         "game_date": "2026-12-27",
         "game_time_utc": "2026-12-27T21:25Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 12,
           "name": "Kansas City Chiefs",
@@ -237,8 +93,152 @@
             "url": "https://www.cbs.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 3,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873146,
+        "game_date": "2026-12-27",
+        "game_time_utc": "2026-12-27T18:00Z",
+        "status": "Final",
+        "home_team": {
+          "id": 1,
+          "name": "Atlanta Falcons",
+          "abbreviation": "ATL"
+        },
+        "away_team": {
+          "id": 27,
+          "name": "Tampa Bay Buccaneers",
+          "abbreviation": "TB"
+        },
+        "venue": "Mercedes-Benz Stadium",
+        "platforms": [
+          {
+            "label": "CBS",
+            "color": "#0033A0",
+            "url": "https://www.cbs.com/"
+          }
+        ],
+        "home_score": 9,
+        "away_score": 26,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873150,
+        "game_date": "2026-12-27",
+        "game_time_utc": "2026-12-27T18:00Z",
+        "status": "Final",
+        "home_team": {
+          "id": 15,
+          "name": "Miami Dolphins",
+          "abbreviation": "MIA"
+        },
+        "away_team": {
+          "id": 24,
+          "name": "Los Angeles Chargers",
+          "abbreviation": "LAC"
+        },
+        "venue": "Hard Rock Stadium",
+        "platforms": [],
+        "home_score": 20,
+        "away_score": 22,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873148,
+        "game_date": "2026-12-27",
+        "game_time_utc": "2026-12-27T18:00Z",
+        "status": "Final",
+        "home_team": {
+          "id": 18,
+          "name": "New Orleans Saints",
+          "abbreviation": "NO"
+        },
+        "away_team": {
+          "id": 22,
+          "name": "Arizona Cardinals",
+          "abbreviation": "ARI"
+        },
+        "venue": "Caesars Superdome",
+        "platforms": [],
+        "home_score": 41,
+        "away_score": 16,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873151,
+        "game_date": "2026-12-27",
+        "game_time_utc": "2026-12-27T18:00Z",
+        "status": "Final",
+        "home_team": {
+          "id": 20,
+          "name": "New York Jets",
+          "abbreviation": "NYJ"
+        },
+        "away_team": {
+          "id": 17,
+          "name": "New England Patriots",
+          "abbreviation": "NE"
+        },
+        "venue": "MetLife Stadium",
+        "platforms": [
+          {
+            "label": "CBS",
+            "color": "#0033A0",
+            "url": "https://www.cbs.com/"
+          }
+        ],
+        "home_score": 34,
+        "away_score": 0,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873144,
+        "game_date": "2026-12-27",
+        "game_time_utc": "2026-12-27T18:00Z",
+        "status": "Final",
+        "home_team": {
+          "id": 23,
+          "name": "Pittsburgh Steelers",
+          "abbreviation": "PIT"
+        },
+        "away_team": {
+          "id": 29,
+          "name": "Carolina Panthers",
+          "abbreviation": "CAR"
+        },
+        "venue": "Acrisure Stadium",
+        "platforms": [],
+        "home_score": 6,
+        "away_score": 16,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873149,
+        "game_date": "2026-12-27",
+        "game_time_utc": "2026-12-27T18:00Z",
+        "status": "Final",
+        "home_team": {
+          "id": 33,
+          "name": "Baltimore Ravens",
+          "abbreviation": "BAL"
+        },
+        "away_team": {
+          "id": 5,
+          "name": "Cleveland Browns",
+          "abbreviation": "CLE"
+        },
+        "venue": "M&T Bank Stadium",
+        "platforms": [
+          {
+            "label": "CBS",
+            "color": "#0033A0",
+            "url": "https://www.cbs.com/"
+          }
+        ],
+        "home_score": 23,
+        "away_score": 20,
         "sport": "nfl"
       },
       {
