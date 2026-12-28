@@ -135,7 +135,7 @@
         "game_pk": 401910201,
         "game_date": "2026-12-28",
         "game_time_utc": "2026-12-28T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 8,
           "name": "Detroit Pistons",
@@ -148,15 +148,15 @@
         },
         "venue": "Little Caesars Arena",
         "platforms": [],
-        "home_score": 83,
-        "away_score": 54,
+        "home_score": 104,
+        "away_score": 97,
         "sport": "nba"
       },
       {
         "game_pk": 401910202,
         "game_date": "2026-12-28",
         "game_time_utc": "2026-12-28T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 24,
           "name": "San Antonio Spurs",
@@ -169,15 +169,15 @@
         },
         "venue": "Frost Bank Center",
         "platforms": [],
-        "home_score": 105,
-        "away_score": 77,
+        "home_score": 132,
+        "away_score": 96,
         "sport": "nba"
       },
       {
         "game_pk": 401910203,
         "game_date": "2026-12-28",
         "game_time_utc": "2026-12-28T01:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 7,
           "name": "Denver Nuggets",
@@ -190,15 +190,15 @@
         },
         "venue": "Ball Arena",
         "platforms": [],
-        "home_score": 40,
-        "away_score": 30,
+        "home_score": 125,
+        "away_score": 102,
         "sport": "nba"
       },
       {
         "game_pk": 401910204,
         "game_date": "2026-12-28",
         "game_time_utc": "2026-12-28T01:30Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 9,
           "name": "Golden State Warriors",
@@ -211,15 +211,15 @@
         },
         "venue": "Chase Center",
         "platforms": [],
-        "home_score": 13,
-        "away_score": 7,
+        "home_score": 105,
+        "away_score": 104,
         "sport": "nba"
       },
       {
         "game_pk": 401910205,
         "game_date": "2026-12-28",
         "game_time_utc": "2026-12-28T02:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 12,
           "name": "LA Clippers",
@@ -232,15 +232,15 @@
         },
         "venue": "Intuit Dome",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 117,
+        "away_score": 119,
         "sport": "nba"
       },
       {
         "game_pk": 401910206,
         "game_date": "2026-12-28",
         "game_time_utc": "2026-12-28T02:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 13,
           "name": "Los Angeles Lakers",
@@ -259,8 +259,8 @@
             "url": "https://www.nba.com/watch"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 110,
+        "away_score": 98,
         "sport": "nba"
       }
     ],

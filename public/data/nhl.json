@@ -90,7 +90,7 @@
         "game_pk": 401893008,
         "game_date": "2026-12-28",
         "game_time_utc": "2026-12-28T00:00Z",
-        "status": "End of Period",
+        "status": "Final",
         "home_team": {
           "id": 10,
           "name": "Montreal Canadiens",
@@ -109,15 +109,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 3,
+        "away_score": 2,
         "sport": "nhl"
       },
       {
         "game_pk": 401893009,
         "game_date": "2026-12-28",
         "game_time_utc": "2026-12-28T00:00Z",
-        "status": "End of Period",
+        "status": "Final",
         "home_team": {
           "id": 11,
           "name": "New Jersey Devils",
@@ -136,15 +136,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 1,
+        "away_score": 4,
         "sport": "nhl"
       },
       {
         "game_pk": 401893010,
         "game_date": "2026-12-28",
         "game_time_utc": "2026-12-28T00:00Z",
-        "status": "End of Period",
+        "status": "Final",
         "home_team": {
           "id": 12,
           "name": "New York Islanders",
@@ -163,15 +163,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 1,
         "sport": "nhl"
       },
       {
         "game_pk": 401893011,
         "game_date": "2026-12-28",
         "game_time_utc": "2026-12-28T01:00Z",
-        "status": "End of Period",
+        "status": "Final",
         "home_team": {
           "id": 25,
           "name": "Anaheim Ducks",
@@ -190,8 +190,8 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 4,
+        "away_score": 3,
         "sport": "nhl"
       }
     ],

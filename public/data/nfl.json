@@ -6,33 +6,6 @@
   "dates": {
     "2026-12-27": [
       {
-        "game_pk": 401873154,
-        "game_date": "2026-12-28",
-        "game_time_utc": "2026-12-28T01:20Z",
-        "status": "In Progress",
-        "home_team": {
-          "id": 6,
-          "name": "Dallas Cowboys",
-          "abbreviation": "DAL"
-        },
-        "away_team": {
-          "id": 30,
-          "name": "Jacksonville Jaguars",
-          "abbreviation": "JAX"
-        },
-        "venue": "AT&T Stadium",
-        "platforms": [
-          {
-            "label": "NBC",
-            "color": "#0B2265",
-            "url": "https://www.nbc.com/"
-          }
-        ],
-        "home_score": 0,
-        "away_score": 14,
-        "sport": "nfl"
-      },
-      {
         "game_pk": 401873146,
         "game_date": "2026-12-27",
         "game_time_utc": "2026-12-27T18:00Z",
@@ -222,6 +195,33 @@
         ],
         "home_score": 20,
         "away_score": 9,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873154,
+        "game_date": "2026-12-28",
+        "game_time_utc": "2026-12-28T01:20Z",
+        "status": "Final",
+        "home_team": {
+          "id": 6,
+          "name": "Dallas Cowboys",
+          "abbreviation": "DAL"
+        },
+        "away_team": {
+          "id": 30,
+          "name": "Jacksonville Jaguars",
+          "abbreviation": "JAX"
+        },
+        "venue": "AT&T Stadium",
+        "platforms": [
+          {
+            "label": "NBC",
+            "color": "#0B2265",
+            "url": "https://www.nbc.com/"
+          }
+        ],
+        "home_score": 24,
+        "away_score": 30,
         "sport": "nfl"
       }
     ],
