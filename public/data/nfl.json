@@ -1,100 +1,35 @@
 {
-  "generated_at": "2026-12-27",
+  "generated_at": "2026-12-28",
   "sport": "nfl",
   "label": "NFL",
-  "game_count": 15,
+  "game_count": 25,
   "dates": {
-    "2026-12-26": [
-      {
-        "game_pk": 401873145,
-        "game_date": "2026-12-26",
-        "game_time_utc": "2026-12-26T21:30Z",
-        "status": "Final",
-        "home_team": {
-          "id": 11,
-          "name": "Indianapolis Colts",
-          "abbreviation": "IND"
-        },
-        "away_team": {
-          "id": 4,
-          "name": "Cincinnati Bengals",
-          "abbreviation": "CIN"
-        },
-        "venue": "Lucas Oil Stadium",
-        "platforms": [],
-        "home_score": 23,
-        "away_score": 41,
-        "sport": "nfl"
-      },
-      {
-        "game_pk": 401873147,
-        "game_date": "2026-12-27",
-        "game_time_utc": "2026-12-27T01:00Z",
-        "status": "Final",
-        "home_team": {
-          "id": 16,
-          "name": "Minnesota Vikings",
-          "abbreviation": "MIN"
-        },
-        "away_team": {
-          "id": 28,
-          "name": "Washington Commanders",
-          "abbreviation": "WSH"
-        },
-        "venue": "U.S. Bank Stadium",
-        "platforms": [],
-        "home_score": 10,
-        "away_score": 17,
-        "sport": "nfl"
-      }
-    ],
     "2026-12-27": [
       {
-        "game_pk": 401873152,
-        "game_date": "2026-12-27",
-        "game_time_utc": "2026-12-27T21:05Z",
+        "game_pk": 401873154,
+        "game_date": "2026-12-28",
+        "game_time_utc": "2026-12-28T01:20Z",
         "status": "In Progress",
         "home_team": {
-          "id": 13,
-          "name": "Las Vegas Raiders",
-          "abbreviation": "LV"
+          "id": 6,
+          "name": "Dallas Cowboys",
+          "abbreviation": "DAL"
         },
         "away_team": {
-          "id": 10,
-          "name": "Tennessee Titans",
-          "abbreviation": "TEN"
+          "id": 30,
+          "name": "Jacksonville Jaguars",
+          "abbreviation": "JAX"
         },
-        "venue": "Allegiant Stadium",
-        "platforms": [],
-        "home_score": 3,
-        "away_score": 0,
-        "sport": "nfl"
-      },
-      {
-        "game_pk": 401873153,
-        "game_date": "2026-12-27",
-        "game_time_utc": "2026-12-27T21:25Z",
-        "status": "In Progress",
-        "home_team": {
-          "id": 12,
-          "name": "Kansas City Chiefs",
-          "abbreviation": "KC"
-        },
-        "away_team": {
-          "id": 25,
-          "name": "San Francisco 49ers",
-          "abbreviation": "SF"
-        },
-        "venue": "Arrowhead Stadium",
+        "venue": "AT&T Stadium",
         "platforms": [
           {
-            "label": "CBS",
-            "color": "#0033A0",
-            "url": "https://www.cbs.com/"
+            "label": "NBC",
+            "color": "#0B2265",
+            "url": "https://www.nbc.com/"
           }
         ],
         "home_score": 0,
-        "away_score": 3,
+        "away_score": 14,
         "sport": "nfl"
       },
       {
@@ -242,30 +177,51 @@
         "sport": "nfl"
       },
       {
-        "game_pk": 401873154,
-        "game_date": "2026-12-28",
-        "game_time_utc": "2026-12-28T01:20Z",
-        "status": "Scheduled",
+        "game_pk": 401873152,
+        "game_date": "2026-12-27",
+        "game_time_utc": "2026-12-27T21:05Z",
+        "status": "Final",
         "home_team": {
-          "id": 6,
-          "name": "Dallas Cowboys",
-          "abbreviation": "DAL"
+          "id": 13,
+          "name": "Las Vegas Raiders",
+          "abbreviation": "LV"
         },
         "away_team": {
-          "id": 30,
-          "name": "Jacksonville Jaguars",
-          "abbreviation": "JAX"
+          "id": 10,
+          "name": "Tennessee Titans",
+          "abbreviation": "TEN"
         },
-        "venue": "AT&T Stadium",
+        "venue": "Allegiant Stadium",
+        "platforms": [],
+        "home_score": 16,
+        "away_score": 10,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873153,
+        "game_date": "2026-12-27",
+        "game_time_utc": "2026-12-27T21:25Z",
+        "status": "Final",
+        "home_team": {
+          "id": 12,
+          "name": "Kansas City Chiefs",
+          "abbreviation": "KC"
+        },
+        "away_team": {
+          "id": 25,
+          "name": "San Francisco 49ers",
+          "abbreviation": "SF"
+        },
+        "venue": "Arrowhead Stadium",
         "platforms": [
           {
-            "label": "NBC",
-            "color": "#0B2265",
-            "url": "https://www.nbc.com/"
+            "label": "CBS",
+            "color": "#0033A0",
+            "url": "https://www.cbs.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 20,
+        "away_score": 9,
         "sport": "nfl"
       }
     ],
@@ -381,6 +337,296 @@
             "label": "Peacock",
             "color": "#000000",
             "url": "https://www.peacocktv.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      }
+    ],
+    "2027-01-03": [
+      {
+        "game_pk": 401873164,
+        "game_date": "2027-01-03",
+        "game_time_utc": "2027-01-03T18:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 1,
+          "name": "Atlanta Falcons",
+          "abbreviation": "ATL"
+        },
+        "away_team": {
+          "id": 18,
+          "name": "New Orleans Saints",
+          "abbreviation": "NO"
+        },
+        "venue": "Mercedes-Benz Stadium",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873162,
+        "game_date": "2027-01-03",
+        "game_time_utc": "2027-01-03T18:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 5,
+          "name": "Cleveland Browns",
+          "abbreviation": "CLE"
+        },
+        "away_team": {
+          "id": 11,
+          "name": "Indianapolis Colts",
+          "abbreviation": "IND"
+        },
+        "venue": "Huntington Bank Field",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873165,
+        "game_date": "2027-01-03",
+        "game_time_utc": "2027-01-03T18:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 6,
+          "name": "Dallas Cowboys",
+          "abbreviation": "DAL"
+        },
+        "away_team": {
+          "id": 19,
+          "name": "New York Giants",
+          "abbreviation": "NYG"
+        },
+        "venue": "AT&T Stadium",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873166,
+        "game_date": "2027-01-03",
+        "game_time_utc": "2027-01-03T18:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 10,
+          "name": "Tennessee Titans",
+          "abbreviation": "TEN"
+        },
+        "away_team": {
+          "id": 23,
+          "name": "Pittsburgh Steelers",
+          "abbreviation": "PIT"
+        },
+        "venue": "Nissan Stadium",
+        "platforms": [
+          {
+            "label": "CBS",
+            "color": "#0033A0",
+            "url": "https://www.cbs.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873161,
+        "game_date": "2027-01-03",
+        "game_time_utc": "2027-01-03T18:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 15,
+          "name": "Miami Dolphins",
+          "abbreviation": "MIA"
+        },
+        "away_team": {
+          "id": 2,
+          "name": "Buffalo Bills",
+          "abbreviation": "BUF"
+        },
+        "venue": "Hard Rock Stadium",
+        "platforms": [
+          {
+            "label": "CBS",
+            "color": "#0033A0",
+            "url": "https://www.cbs.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873163,
+        "game_date": "2027-01-03",
+        "game_time_utc": "2027-01-03T18:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 20,
+          "name": "New York Jets",
+          "abbreviation": "NYJ"
+        },
+        "away_team": {
+          "id": 16,
+          "name": "Minnesota Vikings",
+          "abbreviation": "MIN"
+        },
+        "venue": "MetLife Stadium",
+        "platforms": [
+          {
+            "label": "CBS",
+            "color": "#0033A0",
+            "url": "https://www.cbs.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873159,
+        "game_date": "2027-01-03",
+        "game_time_utc": "2027-01-03T18:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 27,
+          "name": "Tampa Bay Buccaneers",
+          "abbreviation": "TB"
+        },
+        "away_team": {
+          "id": 14,
+          "name": "Los Angeles Rams",
+          "abbreviation": "LAR"
+        },
+        "venue": "Raymond James Stadium",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873167,
+        "game_date": "2027-01-03",
+        "game_time_utc": "2027-01-03T18:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 29,
+          "name": "Carolina Panthers",
+          "abbreviation": "CAR"
+        },
+        "away_team": {
+          "id": 26,
+          "name": "Seattle Seahawks",
+          "abbreviation": "SEA"
+        },
+        "venue": "Bank of America Stadium",
+        "platforms": [
+          {
+            "label": "CBS",
+            "color": "#0033A0",
+            "url": "https://www.cbs.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873168,
+        "game_date": "2027-01-03",
+        "game_time_utc": "2027-01-03T21:05Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 22,
+          "name": "Arizona Cardinals",
+          "abbreviation": "ARI"
+        },
+        "away_team": {
+          "id": 13,
+          "name": "Las Vegas Raiders",
+          "abbreviation": "LV"
+        },
+        "venue": "State Farm Stadium",
+        "platforms": [
+          {
+            "label": "CBS",
+            "color": "#0033A0",
+            "url": "https://www.cbs.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873169,
+        "game_date": "2027-01-03",
+        "game_time_utc": "2027-01-03T21:25Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 3,
+          "name": "Chicago Bears",
+          "abbreviation": "CHI"
+        },
+        "away_team": {
+          "id": 8,
+          "name": "Detroit Lions",
+          "abbreviation": "DET"
+        },
+        "venue": "Soldier Field",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873170,
+        "game_date": "2027-01-03",
+        "game_time_utc": "2027-01-03T21:25Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 25,
+          "name": "San Francisco 49ers",
+          "abbreviation": "SF"
+        },
+        "away_team": {
+          "id": 21,
+          "name": "Philadelphia Eagles",
+          "abbreviation": "PHI"
+        },
+        "venue": "Levi's Stadium",
+        "platforms": [],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nfl"
+      },
+      {
+        "game_pk": 401873157,
+        "game_date": "2027-01-04",
+        "game_time_utc": "2027-01-04T01:20Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 17,
+          "name": "New England Patriots",
+          "abbreviation": "NE"
+        },
+        "away_team": {
+          "id": 7,
+          "name": "Denver Broncos",
+          "abbreviation": "DEN"
+        },
+        "venue": "Gillette Stadium",
+        "platforms": [
+          {
+            "label": "NBC",
+            "color": "#0B2265",
+            "url": "https://www.nbc.com/"
           }
         ],
         "home_score": null,
