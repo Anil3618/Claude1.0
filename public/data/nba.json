@@ -30,7 +30,7 @@
         "game_pk": 401910208,
         "game_date": "2026-12-29",
         "game_time_utc": "2026-12-29T01:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 2,
           "name": "Boston Celtics",
@@ -49,15 +49,15 @@
             "url": "https://www.nbc.com/"
           }
         ],
-        "home_score": 120,
-        "away_score": 106,
+        "home_score": 134,
+        "away_score": 120,
         "sport": "nba"
       },
       {
         "game_pk": 401910209,
         "game_date": "2026-12-29",
         "game_time_utc": "2026-12-29T02:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 21,
           "name": "Phoenix Suns",
@@ -70,15 +70,15 @@
         },
         "venue": "Mortgage Matchup Center",
         "platforms": [],
-        "home_score": 67,
-        "away_score": 50,
+        "home_score": 110,
+        "away_score": 107,
         "sport": "nba"
       },
       {
         "game_pk": 401910210,
         "game_date": "2026-12-29",
         "game_time_utc": "2026-12-29T03:30Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 7,
           "name": "Denver Nuggets",
@@ -97,8 +97,8 @@
             "url": "https://www.nbc.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 101,
+        "away_score": 113,
         "sport": "nba"
       }
     ],
