@@ -1217,7 +1217,13 @@
           "abbreviation": "CHI"
         },
         "venue": "Gainbridge Fieldhouse",
-        "platforms": [],
+        "platforms": [
+          {
+            "label": "Peacock",
+            "color": "#000000",
+            "url": "https://www.peacocktv.com/"
+          }
+        ],
         "home_score": null,
         "away_score": null,
         "sport": "nba"
