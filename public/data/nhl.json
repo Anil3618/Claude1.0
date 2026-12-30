@@ -9,7 +9,7 @@
         "game_pk": 401893019,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 10,
           "name": "Montreal Canadiens",
@@ -28,15 +28,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": 1,
-        "away_score": 2,
+        "home_score": 3,
+        "away_score": 4,
         "sport": "nhl"
       },
       {
         "game_pk": 401893020,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 14,
           "name": "Ottawa Senators",
@@ -55,15 +55,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": 4,
-        "away_score": 1,
+        "home_score": 5,
+        "away_score": 2,
         "sport": "nhl"
       },
       {
         "game_pk": 401893021,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 20,
           "name": "Tampa Bay Lightning",
@@ -82,15 +82,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": 2,
-        "away_score": 1,
+        "home_score": 4,
+        "away_score": 5,
         "sport": "nhl"
       },
       {
         "game_pk": 401893022,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T00:00Z",
-        "status": "End of Period",
+        "status": "Final",
         "home_team": {
           "id": 13,
           "name": "New York Rangers",
@@ -109,15 +109,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 5,
+        "away_score": 4,
         "sport": "nhl"
       },
       {
         "game_pk": 401893023,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 16,
           "name": "Pittsburgh Penguins",
@@ -136,15 +136,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": 2,
-        "away_score": 4,
+        "home_score": 4,
+        "away_score": 7,
         "sport": "nhl"
       },
       {
         "game_pk": 401893024,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T01:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 4,
           "name": "Chicago Blackhawks",
@@ -163,15 +163,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 5,
         "sport": "nhl"
       },
       {
         "game_pk": 401893025,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T01:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 3,
           "name": "Calgary Flames",
@@ -190,15 +190,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 5,
+        "away_score": 1,
         "sport": "nhl"
       },
       {
         "game_pk": 401893026,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T02:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 17,
           "name": "Colorado Avalanche",
@@ -217,15 +217,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 5,
+        "away_score": 3,
         "sport": "nhl"
       },
       {
         "game_pk": 401893027,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T02:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 129764,
           "name": "Utah Mammoth",
@@ -244,15 +244,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 5,
+        "away_score": 2,
         "sport": "nhl"
       },
       {
         "game_pk": 401893028,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T02:40Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 124292,
           "name": "Seattle Kraken",
@@ -271,15 +271,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 3,
+        "away_score": 1,
         "sport": "nhl"
       },
       {
         "game_pk": 401893029,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T03:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 25,
           "name": "Anaheim Ducks",
@@ -298,8 +298,8 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 5,
         "sport": "nhl"
       }
     ],

@@ -9,7 +9,7 @@
         "game_pk": 401910211,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 1,
           "name": "Atlanta Hawks",
@@ -22,15 +22,15 @@
         },
         "venue": "State Farm Arena",
         "platforms": [],
-        "home_score": 44,
-        "away_score": 50,
+        "home_score": 112,
+        "away_score": 111,
         "sport": "nba"
       },
       {
         "game_pk": 401910212,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T00:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 30,
           "name": "Charlotte Hornets",
@@ -43,15 +43,15 @@
         },
         "venue": "Spectrum Center",
         "platforms": [],
-        "home_score": 41,
-        "away_score": 37,
+        "home_score": 102,
+        "away_score": 79,
         "sport": "nba"
       },
       {
         "game_pk": 401910213,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T00:00Z",
-        "status": "Halftime",
+        "status": "Final",
         "home_team": {
           "id": 11,
           "name": "Indiana Pacers",
@@ -64,15 +64,15 @@
         },
         "venue": "Gainbridge Fieldhouse",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 120,
+        "away_score": 118,
         "sport": "nba"
       },
       {
         "game_pk": 401910214,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T01:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 6,
           "name": "Dallas Mavericks",
@@ -91,15 +91,15 @@
             "url": "https://www.nbc.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 115,
+        "away_score": 99,
         "sport": "nba"
       },
       {
         "game_pk": 401910215,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T01:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 29,
           "name": "Memphis Grizzlies",
@@ -112,15 +112,15 @@
         },
         "venue": "FedExForum",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 104,
+        "away_score": 123,
         "sport": "nba"
       },
       {
         "game_pk": 401910216,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T01:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 25,
           "name": "Oklahoma City Thunder",
@@ -133,15 +133,15 @@
         },
         "venue": "Paycom Center",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 116,
+        "away_score": 104,
         "sport": "nba"
       },
       {
         "game_pk": 401910217,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T03:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 22,
           "name": "Portland Trail Blazers",
@@ -154,15 +154,15 @@
         },
         "venue": "Moda Center",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 132,
+        "away_score": 118,
         "sport": "nba"
       },
       {
         "game_pk": 401910218,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T03:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 23,
           "name": "Sacramento Kings",
@@ -175,15 +175,15 @@
         },
         "venue": "Golden 1 Center",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 85,
+        "away_score": 128,
         "sport": "nba"
       },
       {
         "game_pk": 401910219,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T03:30Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 13,
           "name": "Los Angeles Lakers",
@@ -202,8 +202,8 @@
             "url": "https://www.nbc.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 131,
+        "away_score": 113,
         "sport": "nba"
       }
     ],
