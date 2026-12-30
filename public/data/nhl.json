@@ -308,7 +308,7 @@
         "game_pk": 401893030,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T21:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 12,
           "name": "New York Islanders",
@@ -327,8 +327,8 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 1,
         "sport": "nhl"
       },
       {
