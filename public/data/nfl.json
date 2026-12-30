@@ -1,43 +1,9 @@
 {
-  "generated_at": "2026-12-29",
+  "generated_at": "2026-12-30",
   "sport": "nfl",
   "label": "NFL",
-  "game_count": 17,
+  "game_count": 16,
   "dates": {
-    "2026-12-28": [
-      {
-        "game_pk": 401873155,
-        "game_date": "2026-12-29",
-        "game_time_utc": "2026-12-29T01:15Z",
-        "status": "Final",
-        "home_team": {
-          "id": 8,
-          "name": "Detroit Lions",
-          "abbreviation": "DET"
-        },
-        "away_team": {
-          "id": 19,
-          "name": "New York Giants",
-          "abbreviation": "NYG"
-        },
-        "venue": "Ford Field",
-        "platforms": [
-          {
-            "label": "ESPN",
-            "color": "#CC0000",
-            "url": "https://www.espn.com/watch/"
-          },
-          {
-            "label": "ABC",
-            "color": "#006DB7",
-            "url": "https://abc.com/"
-          }
-        ],
-        "home_score": 17,
-        "away_score": 10,
-        "sport": "nfl"
-      }
-    ],
     "2026-12-31": [
       {
         "game_pk": 401873156,

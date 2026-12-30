@@ -1,206 +1,15 @@
 {
-  "generated_at": "2026-12-29",
+  "generated_at": "2026-12-30",
   "sport": "nhl",
   "label": "NHL",
-  "game_count": 62,
+  "game_count": 64,
   "dates": {
-    "2026-12-28": [
-      {
-        "game_pk": 401893012,
-        "game_date": "2026-12-28",
-        "game_time_utc": "2026-12-28T19:00Z",
-        "status": "Final",
-        "home_team": {
-          "id": 30,
-          "name": "Minnesota Wild",
-          "abbreviation": "MIN"
-        },
-        "away_team": {
-          "id": 37,
-          "name": "Vegas Golden Knights",
-          "abbreviation": "VGK"
-        },
-        "venue": "Grand Casino Arena",
-        "platforms": [
-          {
-            "label": "ESPN+",
-            "color": "#CC0000",
-            "url": "https://plus.espn.com/"
-          }
-        ],
-        "home_score": 4,
-        "away_score": 3,
-        "sport": "nhl"
-      },
-      {
-        "game_pk": 401893013,
-        "game_date": "2026-12-29",
-        "game_time_utc": "2026-12-29T00:00Z",
-        "status": "Final",
-        "home_team": {
-          "id": 2,
-          "name": "Buffalo Sabres",
-          "abbreviation": "BUF"
-        },
-        "away_team": {
-          "id": 5,
-          "name": "Detroit Red Wings",
-          "abbreviation": "DET"
-        },
-        "venue": "KeyBank Center",
-        "platforms": [
-          {
-            "label": "ESPN+",
-            "color": "#CC0000",
-            "url": "https://plus.espn.com/"
-          }
-        ],
-        "home_score": 2,
-        "away_score": 6,
-        "sport": "nhl"
-      },
-      {
-        "game_pk": 401893014,
-        "game_date": "2026-12-29",
-        "game_time_utc": "2026-12-29T00:00Z",
-        "status": "Final",
-        "home_team": {
-          "id": 26,
-          "name": "Florida Panthers",
-          "abbreviation": "FLA"
-        },
-        "away_team": {
-          "id": 27,
-          "name": "Nashville Predators",
-          "abbreviation": "NSH"
-        },
-        "venue": "Amerant Bank Arena",
-        "platforms": [
-          {
-            "label": "ESPN+",
-            "color": "#CC0000",
-            "url": "https://plus.espn.com/"
-          }
-        ],
-        "home_score": 3,
-        "away_score": 2,
-        "sport": "nhl"
-      },
-      {
-        "game_pk": 401893015,
-        "game_date": "2026-12-29",
-        "game_time_utc": "2026-12-29T00:00Z",
-        "status": "Final",
-        "home_team": {
-          "id": 23,
-          "name": "Washington Capitals",
-          "abbreviation": "WSH"
-        },
-        "away_team": {
-          "id": 6,
-          "name": "Edmonton Oilers",
-          "abbreviation": "EDM"
-        },
-        "venue": "Capital One Arena",
-        "platforms": [
-          {
-            "label": "ESPN+",
-            "color": "#CC0000",
-            "url": "https://plus.espn.com/"
-          }
-        ],
-        "home_score": 4,
-        "away_score": 2,
-        "sport": "nhl"
-      },
-      {
-        "game_pk": 401893016,
-        "game_date": "2026-12-29",
-        "game_time_utc": "2026-12-29T00:00Z",
-        "status": "Final",
-        "home_team": {
-          "id": 7,
-          "name": "Carolina Hurricanes",
-          "abbreviation": "CAR"
-        },
-        "away_team": {
-          "id": 20,
-          "name": "Tampa Bay Lightning",
-          "abbreviation": "TB"
-        },
-        "venue": "Lenovo Center",
-        "platforms": [
-          {
-            "label": "ESPN+",
-            "color": "#CC0000",
-            "url": "https://plus.espn.com/"
-          }
-        ],
-        "home_score": 6,
-        "away_score": 2,
-        "sport": "nhl"
-      },
-      {
-        "game_pk": 401893017,
-        "game_date": "2026-12-29",
-        "game_time_utc": "2026-12-29T01:00Z",
-        "status": "Final",
-        "home_team": {
-          "id": 28,
-          "name": "Winnipeg Jets",
-          "abbreviation": "WPG"
-        },
-        "away_team": {
-          "id": 18,
-          "name": "San Jose Sharks",
-          "abbreviation": "SJ"
-        },
-        "venue": "Canada Life Centre",
-        "platforms": [
-          {
-            "label": "ESPN+",
-            "color": "#CC0000",
-            "url": "https://plus.espn.com/"
-          }
-        ],
-        "home_score": 0,
-        "away_score": 5,
-        "sport": "nhl"
-      },
-      {
-        "game_pk": 401893018,
-        "game_date": "2026-12-29",
-        "game_time_utc": "2026-12-29T02:30Z",
-        "status": "Final",
-        "home_team": {
-          "id": 22,
-          "name": "Vancouver Canucks",
-          "abbreviation": "VAN"
-        },
-        "away_team": {
-          "id": 8,
-          "name": "Los Angeles Kings",
-          "abbreviation": "LA"
-        },
-        "venue": "Rogers Arena",
-        "platforms": [
-          {
-            "label": "ESPN+",
-            "color": "#CC0000",
-            "url": "https://plus.espn.com/"
-          }
-        ],
-        "home_score": 2,
-        "away_score": 3,
-        "sport": "nhl"
-      }
-    ],
     "2026-12-29": [
       {
         "game_pk": 401893019,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T00:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 10,
           "name": "Montreal Canadiens",
@@ -219,15 +28,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 1,
+        "away_score": 2,
         "sport": "nhl"
       },
       {
         "game_pk": 401893020,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T00:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 14,
           "name": "Ottawa Senators",
@@ -246,15 +55,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 4,
+        "away_score": 1,
         "sport": "nhl"
       },
       {
         "game_pk": 401893021,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T00:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 20,
           "name": "Tampa Bay Lightning",
@@ -273,15 +82,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 1,
         "sport": "nhl"
       },
       {
         "game_pk": 401893022,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T00:00Z",
-        "status": "Scheduled",
+        "status": "End of Period",
         "home_team": {
           "id": 13,
           "name": "New York Rangers",
@@ -308,7 +117,7 @@
         "game_pk": 401893023,
         "game_date": "2026-12-30",
         "game_time_utc": "2026-12-30T00:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 16,
           "name": "Pittsburgh Penguins",
@@ -327,8 +136,8 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 4,
         "sport": "nhl"
       },
       {
@@ -1681,6 +1490,256 @@
           "abbreviation": "NJ"
         },
         "venue": "SAP Center at San Jose",
+        "platforms": [
+          {
+            "label": "ESPN+",
+            "color": "#CC0000",
+            "url": "https://plus.espn.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      }
+    ],
+    "2027-01-05": [
+      {
+        "game_pk": 401893073,
+        "game_date": "2027-01-06",
+        "game_time_utc": "2027-01-06T00:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 7,
+          "name": "Carolina Hurricanes",
+          "abbreviation": "CAR"
+        },
+        "away_team": {
+          "id": 19,
+          "name": "St. Louis Blues",
+          "abbreviation": "STL"
+        },
+        "venue": "Lenovo Center",
+        "platforms": [
+          {
+            "label": "ESPN+",
+            "color": "#CC0000",
+            "url": "https://plus.espn.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401893074,
+        "game_date": "2027-01-06",
+        "game_time_utc": "2027-01-06T00:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 29,
+          "name": "Columbus Blue Jackets",
+          "abbreviation": "CBJ"
+        },
+        "away_team": {
+          "id": 13,
+          "name": "New York Rangers",
+          "abbreviation": "NYR"
+        },
+        "venue": "Nationwide Arena",
+        "platforms": [
+          {
+            "label": "ESPN+",
+            "color": "#CC0000",
+            "url": "https://plus.espn.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401893075,
+        "game_date": "2027-01-06",
+        "game_time_utc": "2027-01-06T00:30Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 1,
+          "name": "Boston Bruins",
+          "abbreviation": "BOS"
+        },
+        "away_team": {
+          "id": 2,
+          "name": "Buffalo Sabres",
+          "abbreviation": "BUF"
+        },
+        "venue": "TD Garden",
+        "platforms": [
+          {
+            "label": "TNT",
+            "color": "#FF8200",
+            "url": "https://www.tntdrama.com/watchtnt"
+          },
+          {
+            "label": "truTV",
+            "color": "#00B4E0",
+            "url": "https://www.trutv.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401893076,
+        "game_date": "2027-01-06",
+        "game_time_utc": "2027-01-06T00:30Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 27,
+          "name": "Nashville Predators",
+          "abbreviation": "NSH"
+        },
+        "away_team": {
+          "id": 6,
+          "name": "Edmonton Oilers",
+          "abbreviation": "EDM"
+        },
+        "venue": "Bridgestone Arena",
+        "platforms": [
+          {
+            "label": "ESPN+",
+            "color": "#CC0000",
+            "url": "https://plus.espn.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401893077,
+        "game_date": "2027-01-06",
+        "game_time_utc": "2027-01-06T01:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 3,
+          "name": "Calgary Flames",
+          "abbreviation": "CGY"
+        },
+        "away_team": {
+          "id": 26,
+          "name": "Florida Panthers",
+          "abbreviation": "FLA"
+        },
+        "venue": "Scotiabank Saddledome",
+        "platforms": [
+          {
+            "label": "ESPN+",
+            "color": "#CC0000",
+            "url": "https://plus.espn.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401893078,
+        "game_date": "2027-01-06",
+        "game_time_utc": "2027-01-06T02:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 129764,
+          "name": "Utah Mammoth",
+          "abbreviation": "UTA"
+        },
+        "away_team": {
+          "id": 14,
+          "name": "Ottawa Senators",
+          "abbreviation": "OTT"
+        },
+        "venue": "Delta Center",
+        "platforms": [
+          {
+            "label": "ESPN+",
+            "color": "#CC0000",
+            "url": "https://plus.espn.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401893079,
+        "game_date": "2027-01-06",
+        "game_time_utc": "2027-01-06T02:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 22,
+          "name": "Vancouver Canucks",
+          "abbreviation": "VAN"
+        },
+        "away_team": {
+          "id": 12,
+          "name": "New York Islanders",
+          "abbreviation": "NYI"
+        },
+        "venue": "Rogers Arena",
+        "platforms": [
+          {
+            "label": "ESPN+",
+            "color": "#CC0000",
+            "url": "https://plus.espn.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401893080,
+        "game_date": "2027-01-06",
+        "game_time_utc": "2027-01-06T02:40Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 124292,
+          "name": "Seattle Kraken",
+          "abbreviation": "SEA"
+        },
+        "away_team": {
+          "id": 20,
+          "name": "Tampa Bay Lightning",
+          "abbreviation": "TB"
+        },
+        "venue": "Climate Pledge Arena",
+        "platforms": [
+          {
+            "label": "ESPN+",
+            "color": "#CC0000",
+            "url": "https://plus.espn.com/"
+          }
+        ],
+        "home_score": null,
+        "away_score": null,
+        "sport": "nhl"
+      },
+      {
+        "game_pk": 401893081,
+        "game_date": "2027-01-06",
+        "game_time_utc": "2027-01-06T03:00Z",
+        "status": "Scheduled",
+        "home_team": {
+          "id": 25,
+          "name": "Anaheim Ducks",
+          "abbreviation": "ANA"
+        },
+        "away_team": {
+          "id": 30,
+          "name": "Minnesota Wild",
+          "abbreviation": "MIN"
+        },
+        "venue": "Honda Center",
         "platforms": [
           {
             "label": "ESPN+",
