@@ -57,7 +57,7 @@
         "game_pk": 401910222,
         "game_date": "2026-12-31",
         "game_time_utc": "2026-12-31T01:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 4,
           "name": "Chicago Bulls",
@@ -78,7 +78,7 @@
         "game_pk": 401910223,
         "game_date": "2026-12-31",
         "game_time_utc": "2026-12-31T02:00Z",
-        "status": "Halftime",
+        "status": "Final",
         "home_team": {
           "id": 21,
           "name": "Phoenix Suns",
@@ -91,15 +91,15 @@
         },
         "venue": "Mortgage Matchup Center",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 123,
+        "away_score": 117,
         "sport": "nba"
       },
       {
         "game_pk": 401910224,
         "game_date": "2026-12-31",
         "game_time_utc": "2026-12-31T02:00Z",
-        "status": "Halftime",
+        "status": "Final",
         "home_team": {
           "id": 26,
           "name": "Utah Jazz",
@@ -112,15 +112,15 @@
         },
         "venue": "Delta Center",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 111,
+        "away_score": 115,
         "sport": "nba"
       },
       {
         "game_pk": 401910225,
         "game_date": "2026-12-31",
         "game_time_utc": "2026-12-31T03:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 9,
           "name": "Golden State Warriors",
@@ -139,8 +139,8 @@
             "url": "https://www.nba.com/watch"
           }
         ],
-        "home_score": 16,
-        "away_score": 15,
+        "home_score": 106,
+        "away_score": 105,
         "sport": "nba"
       }
     ],
