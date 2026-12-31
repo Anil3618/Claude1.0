@@ -146,7 +146,7 @@
         "game_pk": 401893035,
         "game_date": "2026-12-31",
         "game_time_utc": "2026-12-31T19:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 14,
           "name": "Ottawa Senators",
@@ -165,15 +165,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 0,
         "sport": "nhl"
       },
       {
         "game_pk": 401893036,
         "game_date": "2026-12-31",
         "game_time_utc": "2026-12-31T19:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 5,
           "name": "Detroit Red Wings",
@@ -192,15 +192,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 1,
         "sport": "nhl"
       },
       {
         "game_pk": 401893037,
         "game_date": "2026-12-31",
         "game_time_utc": "2026-12-31T19:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 20,
           "name": "Tampa Bay Lightning",
@@ -219,15 +219,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 0,
         "sport": "nhl"
       },
       {
         "game_pk": 401893038,
         "game_date": "2026-12-31",
         "game_time_utc": "2026-12-31T19:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 29,
           "name": "Columbus Blue Jackets",
@@ -246,8 +246,8 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 2,
         "sport": "nhl"
       },
       {
