@@ -126,7 +126,7 @@
         "game_pk": 401910231,
         "game_date": "2026-12-31",
         "game_time_utc": "2026-12-31T23:00Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 23,
           "name": "Sacramento Kings",
@@ -139,15 +139,15 @@
         },
         "venue": "Golden 1 Center",
         "platforms": [],
-        "home_score": 92,
-        "away_score": 109,
+        "home_score": 105,
+        "away_score": 129,
         "sport": "nba"
       },
       {
         "game_pk": 401910232,
         "game_date": "2027-01-01",
         "game_time_utc": "2027-01-01T01:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 3,
           "name": "New Orleans Pelicans",
@@ -160,15 +160,15 @@
         },
         "venue": "Smoothie King Center",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 111,
+        "away_score": 116,
         "sport": "nba"
       },
       {
         "game_pk": 401910233,
         "game_date": "2027-01-01",
         "game_time_utc": "2027-01-01T01:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 25,
           "name": "Oklahoma City Thunder",
@@ -181,15 +181,15 @@
         },
         "venue": "Paycom Center",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 114,
+        "away_score": 109,
         "sport": "nba"
       },
       {
         "game_pk": 401910234,
         "game_date": "2027-01-01",
         "game_time_utc": "2027-01-01T02:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 21,
           "name": "Phoenix Suns",
@@ -208,8 +208,8 @@
             "url": "https://www.nba.com/watch"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 121,
+        "away_score": 102,
         "sport": "nba"
       }
     ],
