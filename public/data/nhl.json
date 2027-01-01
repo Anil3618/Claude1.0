@@ -232,7 +232,7 @@
         "game_pk": 401893042,
         "game_date": "2027-01-01",
         "game_time_utc": "2027-01-01T19:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 27,
           "name": "Nashville Predators",
@@ -251,15 +251,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 4,
+        "away_score": 3,
         "sport": "nhl"
       },
       {
         "game_pk": 401893043,
         "game_date": "2027-01-01",
         "game_time_utc": "2027-01-01T20:00Z",
-        "status": "Scheduled",
+        "status": "Final",
         "home_team": {
           "id": 4,
           "name": "Chicago Blackhawks",
@@ -278,15 +278,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 3,
+        "away_score": 2,
         "sport": "nhl"
       },
       {
         "game_pk": 401893044,
         "game_date": "2027-01-01",
         "game_time_utc": "2027-01-01T21:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 25,
           "name": "Anaheim Ducks",
@@ -305,15 +305,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 1,
         "sport": "nhl"
       },
       {
         "game_pk": 401893045,
         "game_date": "2027-01-01",
         "game_time_utc": "2027-01-01T21:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 18,
           "name": "San Jose Sharks",
@@ -332,15 +332,15 @@
             "url": "https://plus.espn.com/"
           }
         ],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 1,
+        "away_score": 2,
         "sport": "nhl"
       },
       {
         "game_pk": 401893046,
         "game_date": "2027-01-01",
         "game_time_utc": "2027-01-01T23:00Z",
-        "status": "Scheduled",
+        "status": "In Progress",
         "home_team": {
           "id": 16,
           "name": "Pittsburgh Penguins",
@@ -353,8 +353,8 @@
         },
         "venue": "PPG Paints Arena",
         "platforms": [],
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 0,
         "sport": "nhl"
       }
     ],
