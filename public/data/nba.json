@@ -126,7 +126,7 @@
         "game_pk": 401910240,
         "game_date": "2027-01-02",
         "game_time_utc": "2027-01-02T02:30Z",
-        "status": "In Progress",
+        "status": "Final",
         "home_team": {
           "id": 26,
           "name": "Utah Jazz",
@@ -139,8 +139,8 @@
         },
         "venue": "Delta Center",
         "platforms": [],
-        "home_score": 90,
-        "away_score": 101,
+        "home_score": 107,
+        "away_score": 121,
         "sport": "nba"
       }
     ],
